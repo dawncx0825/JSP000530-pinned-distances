@@ -1,0 +1,237 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\D}{D_P}
+\newcommand{\scproof}{https://github.com/1337isnot1337/solved-conjectures/blob/3456562bf6997ea7fb9ecf439e1670c872ece665}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt}
+\begin{document}
+\begin{center}
+{\Large\bfseries Pinned distances with no four points on a circle}\\[5pt]
+{\large The two questions in Erd\H os 654}\\[4pt]
+A proof note accompanying a Lean formalization \quad December 2026
+\end{center}
+
+\section{The two bounds}
+Call $P\subset\R^2$ admissible if no Euclidean circle contains four of its
+points. Collinearities are unrestricted. For $n=|P|\ge1$, set
+\[
+ \D(x)=\bigl|\{\|x-y\|:y\in P\setminus\{x\}\}\bigr|,\qquad
+ f(n)=\min_P\ \max_{x\in P}\D(x),
+\]
+where the minimum ranges over all admissible sets of size $n$. The set of
+possible maxima is a nonempty finite set of integers. The questions
+\cite{problem} ask whether $f(n)/n$ tends to one and whether its lower
+limit exceeds one third.
+
+\begin{theorem}\label{main}
+There are absolute $c>0$ and $N$ such that for every $n\ge N$ and every
+admissible $n$-point set $P$, more than $cn$ points $x\in P$ satisfy
+$\D(x)>(1/3+c)n$. For each $n\ge1$ there is an admissible set for which
+$\max_x\D(x)=\lceil 3n/4\rceil-1$. Consequently
+\[
+  \tfrac13 < \liminf_{n\to\infty} f(n)/n
+  \le \limsup_{n\to\infty} f(n)/n \le \tfrac34 .
+\]
+\end{theorem}
+
+The main lower bound is due to the Solved Conjectures project
+\cite{sc}. The two-axis counterexample is due to Aletheia, reported by
+Feng et al.\ \cite{feng}. An even/odd Lean construction for $4m$ points was also recorded in
+\href{https://github.com/TheJustinSunPrize/awards/pull/348}{award PR 348} by ketianzhang1-lang.
+We use parity for every size, derive
+a density statement and give a separate finite direction estimate.
+We make no claim of priority for either answer. The displayed upper
+bound need not be optimal.
+
+\paragraph{Input from Solved Conjectures.}
+By the arbitrary-collinearity theorem of \cite{sc}, there are absolute
+$\eta>0$ and $N$ such that for every admissible $P$ of size $n\ge N$,
+\begin{equation}\label{mean}
+ \sum_{x\in P}\D(x)>(1/3+\eta)n^2.
+\end{equation}
+This is the only external geometric theorem needed here. In its Lean
+statement the plane is Euclidean two-space, the circle cap is imposed
+for every center and radius, and the image under distance is taken
+after deleting the pin. A circle violating the cap contains a four-element
+cospherical subset, and conversely. Distance symmetry identifies the two
+orders of arguments. The proof is non-effective.
+
+\paragraph{Lower bound in Theorem~\ref{main}.}
+Take $c=\eta/2$ and let $g$ count the pins above $(1/3+c)n$. Since
+$\D(x)\le n-1$, the sum in \eqref{mean} is at most
+$(1/3+c)n^2+gn$. Hence $g>cn$. These constants precede both universal
+quantifiers. Minimizing over $P$ now gives the lower-limit assertion.
+
+\newpage
+\section{An upper example at every size}
+Feng et al.\ use signed powers of two and three on perpendicular axes,
+with $m$ positive coordinates on each axis and $n=4m$, $m\ge10$.
+A circle through two points $(u,0),(v,0)$ and two points $(0,s),(0,t)$
+would have $uv=st$. Indeed its equation can be written as
+\[
+ X^2+Y^2-2hX-2kY+w=0,
+\]
+and restriction to either axis gives a monic quadratic with constant
+term $w$. This argument also works when the origin lies outside the
+chords. The two products have unequal absolute values by unique
+factorization. A circle meets either axis at most twice, so the
+construction is admissible. Each pin sees at most $2m-1$ distances
+on its axis and $m$ across. Already this subsequence contradicts the
+near-one assertion with $\varepsilon=1/4$.
+
+\paragraph{Proof of the upper bound in Theorem~\ref{main}.}
+Let $a=\lceil n/2\rceil$ and $b=\lfloor n/2\rfloor$. Take the first
+$a$ entries of the first list as horizontal coordinates and the first
+$b$ of the second as vertical coordinates, setting the other coordinate
+to zero in each case.
+\[
+  2,-2,4,-4,6,-6,\ldots \qquad
+  1,-1,3,-3,5,-5,\ldots
+\]
+The product test now fails by parity. For a horizontal pin the number
+of distances is at most $a-1+\lceil b/2\rceil$. For a vertical pin it
+is at most $b-1+\lceil a/2\rceil$. The former is at least the latter
+since their difference is $\lfloor a/2\rfloor-\lfloor b/2\rfloor$.
+The rightmost horizontal pin attains the former bound. Its on-axis
+distances are distinct and the cross-axis distances distinguish
+absolute vertical coordinates. No overlap is possible since on-axis
+squares are even and cross-axis squares are odd. For $n=4m+r$ with
+$r=0,1,2,3$ the resulting maxima are respectively
+$3m-1,3m,3m+1,3m+2$. This proves the assertion. \qed
+
+In particular, each site-centered circle in this example contains at
+most two other sites. The points are allowed to be collinear. The
+construction gives no general-position counterexample.
+
+\section{Counting the missing triples}
+Let $t_i(x)$ count the radii occurring exactly $i$ times from $x$, and put
+$t_i=\sum_x t_i(x)$. The cap gives
+\[
+ 3\D(x)=n-1+2t_1(x)+t_2(x).
+\]
+Write $N_2=\binom n2$. For each perpendicular bisector $L$ of a pair,
+put $a_L=|L\cap P|$ and let $b_L$ count its unordered base pairs.
+Counting isosceles triangles with a specified apex gives
+\[
+ \sum_L b_L=N_2,\quad T=\sum_L a_L b_L=t_2+3t_3,\quad
+ \Delta=2N_2-T=t_1+t_2.
+\]
+Thus \eqref{mean} yields $2\Delta\ge 2t_1+t_2>3\eta n^2+n$. In
+particular the quadratic defect required by the averaging approach
+holds even though an individual line can contribute negatively.
+
+\newpage
+\section{A finite estimate for arbitrary collinearities}
+Let $s(\theta)$ count unordered pairs of direction $\theta$ modulo
+$\pi$, with missing directions assigned zero. Define
+\[
+ B=\sum_{\theta}(s(\theta)-s(\theta+\pi/2))_+,\qquad
+ H=\sum_{M}\binom{|P\cap M|}{3},
+\]
+where $M$ ranges over lines spanned by $P$. Binomial coefficients are
+zero when the upper argument is smaller than the lower one.
+
+\begin{lemma}\label{pairs}
+For any admissible $P$,
+$\displaystyle\sum_L\binom{b_L}{2}\le\sum_M\binom{|P\cap M|-1}{3}$.
+\end{lemma}
+\begin{proof}
+Reflection in $L$ pairs disjoint endpoints. Put $L$ on the vertical
+axis. Two pairs $(\pm u,h)$ and $(\pm v,k)$ with $h\ne k$ would have
+a common circle, since $u^2+(h-y)^2=v^2+(k-y)^2$ is linear in $y$
+with nonzero slope. Thus the pairs for $L$ all lie on one perpendicular
+line $M$.
+
+Order the $m$ points of $M$ along it. Two different pairs with a shared
+midpoint are nested. For fixed outer endpoints of indices $i<j$ the
+number of possible inner pairs is at most $\lfloor(j-i-1)/2\rfloor$,
+since the inner endpoints must match by reflection. This is at most
+$(j-i-2)_+$. Summing over $i<j$ counts triples of indices in
+$\{1,\ldots,m-1\}$, by choosing the first index $i$, the last $j-1$
+and a middle index strictly between them. The outer pair determines
+the bisector. Thus no term is charged to two carrier lines.
+\end{proof}
+
+\begin{theorem}\label{dir}
+For all admissible $P$, $\Delta\ge B-H$.
+\end{theorem}
+\begin{proof}
+Put $x_L=(a_L-1)_+$. At $L$, match $\min(x_L,b_L)$ distinct bases to
+as many distinct pairs on $L$, for instance using a star on its sites.
+A target pair determines its line, so the partial map is injective.
+The directions of source and target differ by $\pi/2$. Each direction
+therefore leaves at least its positive excess unmatched. Hence
+\[
+ B-\Delta\le \sum_L\bigl((a_L-1)b_L-\min(x_L,b_L)\bigr)
+ \le\sum_L\left(\binom{x_L}{2}+\binom{b_L}{2}\right).
+\]
+For the last inequality use $xy-\min(x,y)=\binom x2+\binom y2-
+\binom{|x-y|}{2}$ for nonnegative integers. Each line with $a_L\ge 3$
+is itself a spanned line. Add Lemma~\ref{pairs} and use
+$\binom{m-1}{2}+\binom{m-1}{3}=\binom m3$ on each spanned line.
+\end{proof}
+
+This estimate retains the direction obstruction when $H=o(n^2)$.
+It cannot by itself prove \eqref{mean}, since $H$ can be cubic.
+In particular, \eqref{mean} is an input independent of Theorem~\ref{dir}.
+
+\newpage
+\section{Proof dependencies and scope}
+The key difficulty in \eqref{mean} is controlling the case where
+almost every ordered pin--site pair belongs to a triple. We summarize
+the argument of \cite{sc} to locate the dependence on the geometric
+hypothesis. The complete proof and its appendices are linked below.
+
+In a hypothetical sequence approaching the trivial mean, the missing
+pairs number $t_1+2t_2=o(n^2)$. The local incidence estimate in
+\cite{sc} bounds the number of ordered quadruples consisting of one
+pin in a prescribed $p$-set and all three equidistant bases in an
+$s$-set by
+\[
+ 10^{15}\bigl(p^{2/3}s^{4/3}+s^2+n^{17/9}\bigr).
+\]
+Its use of the reflection argument requires a cap even for circles
+centered off the set. Farthest-site sampling and eight projection orders
+give a closed chain $C$ of positive mass in a limiting pair of ranks.
+The carrier estimates force the marked spatial mass onto atoms after
+rescaling. One can choose an atom retaining
+$20000\,\rho(U\setminus C)<\rho(C)$ for a fixed open neighborhood $U$
+of $C$ and the current rank law $\rho$.
+
+The two rank intervals shrink by a common factor at most $b<1$ at
+each step. A sufficiently small rank box meets $C$ and lies inside
+$U$, by compactness. The retained inequality would then give
+$\rho(C^c)<1/20000$, whereas the terminal estimate gives
+$\rho(C^c)>1/10000$. The depth required is finite. Neither number
+is an admissible numerical value for the gap without further work.
+
+\paragraph{Formalization boundary.}
+The combined theorem \texttt{JSP530.erdos654} derives the negative and
+positive statements in one Lean environment. The upper construction
+only needs the strict inequality for each size. The proof of equality
+for the listed order, and the finite direction estimate, are written
+arguments. The general-position near-one question and the one-third
+question with a cap only at site centers are separate variants
+\cite{erdos}. No solution of either variant is claimed here.
+
+\begin{thebibliography}{9}\small
+\bibitem{problem} T. Bloom, ed.,
+\href{https://www.erdosproblems.com/654}{Erd\H os Problem 654}, two pinned-distance questions.
+\bibitem{erdos} P. Erd\H os,
+\href{https://www.renyi.hu/~p_erdos/1987-27.pdf\#page=2}{Some combinatorial and metric problems in geometry},
+Intuitive Geometry (1987), 167--177, especially p.~168, (3)--(5).
+\bibitem{feng} T. Feng et al.,
+\href{https://arxiv.org/pdf/2601.22401v3}{Semi-Autonomous Mathematics Discovery with Gemini},
+arXiv:2601.22401v3 (2026), Remark 3.1 and Theorem 3.
+\bibitem{sc} Solved Conjectures project, WadeDavis research session with Codex,
+\href{\scproof/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md}{A positive gap for pinned distances with arbitrary collinearities}
+(2026), \href{\scproof/lean/Conjectures/ErdosPinnedDistanceTheorem.lean}{Lean theorem
+\texttt{ErdosPinnedDistances.erdos\_654\_one\_third}}, revision
+\texttt{3456562bf699}.
+\end{thebibliography}
+\end{document}

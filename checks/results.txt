@@ -1,0 +1,4 @@
+degenerate example H B delta F (5, 15, 33, 6)
+parity axes n=1..128 passed
+4 3 admissible 1165 general 576 by size {3: 220, 4: 441, 5: 408, 6: 96}
+4 4 admissible 6076 general 2570 by size {3: 560, 4: 1636, 5: 2480, 6: 1296, 7: 104}
