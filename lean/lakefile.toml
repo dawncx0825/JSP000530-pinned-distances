@@ -1,6 +1,6 @@
 name = "jsp530"
-version = "1.0.0"
-defaultTargets = ["Audit"]
+version = "2.0.0"
+defaultTargets = ["Audit", "CheckBoth"]
 
 [[require]]
 name = "mathlib"
@@ -11,7 +11,6 @@ rev = "v4.35.0"
 # the imported modules, without the external project's per-process -M4500.
 [[lean_lib]]
 name = "Conjectures"
-srcDir = ".lake/upstream/lean"
 moreLeanArgs = ["-j2"]
 
 [[lean_lib]]
@@ -22,3 +21,6 @@ name = "Solution"
 
 [[lean_lib]]
 name = "Audit"
+
+[[lean_lib]]
+name = "CheckBoth"

@@ -1,0 +1,3 @@
+'CheckBoth.part_i' depends on axioms: [propext, choice, Quot.sound]
+'CheckBoth.part_ii' depends on axioms: [propext, choice, Quot.sound]
+'CheckBoth.both' depends on axioms: [propext, choice, Quot.sound]

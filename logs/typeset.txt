@@ -1,0 +1,10 @@
+Inline formulas, displays, links: [768, 32, 32]
+Tectonic 0.17.0
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "main.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `main.log` (11.49609375 KiB)
+note: Writing `main.pdf` (180.84765625 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Output written on main.xdv (23 pages, 650432 bytes).

@@ -1,0 +1,4 @@
+Solution closure: 152 project modules
+Audit and CheckBoth closure: 154 project modules
+Checked proof-map declaration anchors: 35
+Verified 150 Lean modules, manuscript and license from 3456562bf6997ea7fb9ecf439e1670c872ece665

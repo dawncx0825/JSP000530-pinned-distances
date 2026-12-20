@@ -1,6 +1,10 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
+\usepackage{fancyhdr}
+\providecommand{\lt}{<}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -9,11 +13,14 @@
 \newcommand{\scproof}{https://github.com/1337isnot1337/solved-conjectures/blob/3456562bf6997ea7fb9ecf439e1670c872ece665}
 \setlength{\parindent}{1.2em}
 \setlength{\parskip}{3pt}
+\hypersetup{pdftitle={A Unified Lean 4 Formalization of Both Questions in Erdos 654},pdfauthor={Xiru An},bookmarksnumbered=true}
 \begin{document}
+\pdfbookmark[1]{Part I. Both questions in Erdos 654}{start}
 \begin{center}
-{\Large\bfseries Pinned distances with no four points on a circle}\\[5pt]
-{\large The two questions in Erd\H os 654}\\[4pt]
-A proof note accompanying a Lean formalization \quad December 2026
+{\LARGE\bfseries A Unified Lean 4 Formalization of Both\\[3pt]
+Questions in Erd\H os 654}\\[6pt]
+{\large Xiru An}\\[2pt]
+JSP-000530 \quad Version 2 \quad 20 December 2026
 \end{center}
 
 \section{The two bounds}
@@ -45,8 +52,8 @@ Feng et al.\ \cite{feng}. An even/odd Lean construction for $4m$ points was also
 \href{https://github.com/TheJustinSunPrize/awards/pull/348}{award PR 348} by ketianzhang1-lang.
 We use parity for every size, derive
 a density statement and give a separate finite direction estimate.
-We make no claim of priority for either answer. The displayed upper
-bound need not be optimal.
+The upper bound need not be optimal. Part~II (p.~\pageref{meanstart})
+contains the original mean-gap proof with its three appendices.
 
 \paragraph{Input from Solved Conjectures.}
 By the arbitrary-collinearity theorem of \cite{sc}, there are absolute
@@ -185,7 +192,7 @@ In particular, \eqref{mean} is an input independent of Theorem~\ref{dir}.
 The key difficulty in \eqref{mean} is controlling the case where
 almost every ordered pin--site pair belongs to a triple. We summarize
 the argument of \cite{sc} to locate the dependence on the geometric
-hypothesis. The complete proof and its appendices are linked below.
+hypothesis. The proof appears in Part~II.
 
 In a hypothetical sequence approaching the trivial mean, the missing
 pairs number $t_1+2t_2=o(n^2)$. The local incidence estimate in
@@ -234,4 +241,114 @@ arXiv:2601.22401v3 (2026), Remark 3.1 and Theorem 3.
 \texttt{ErdosPinnedDistances.erdos\_654\_one\_third}}, revision
 \texttt{3456562bf699}.
 \end{thebibliography}
+
+\clearpage
+\section{How to check both statements in Lean}
+\label{guide}
+The Lean project uses version 4.35.0. The original proof commit
+\href{https://github.com/dawncx0825/JSP000530-pinned-distances/commit/e7559d3627fb463f04a0e6512f8bba6fe07f7ebd}{\texttt{e7559d3627fb}} contains the three
+local proof and audit files. This edition also supplies the source
+of every imported Solved Conjectures module, the separate statement
+check, and a map of the mathematical dependencies. The local proof
+files are unchanged.
+
+\paragraph{The common statement.}
+Write $Q(P)$ for the proposition that no four-element subset of $P$ is
+cospherical. The first assertion under consideration is
+\[
+ \forall\varepsilon>0\ \exists N\ \forall n\ge N\ \forall P,\quad
+ |P|=n\land Q(P)\ \Longrightarrow\
+ \exists x\in P,\ \D(x)>(1-\varepsilon)n .
+\]
+Call it $\mathcal A$. Write $\mathcal B$ for the assertion
+\[
+ \exists c>0\ \exists N\ \forall n\ge N\ \forall P,\quad
+ |P|=n\land Q(P)\ \Longrightarrow\
+ \exists x\in P,\ \D(x)>(1/3+c)n .
+\]
+The conclusion is $(\neg\mathcal A)\land\mathcal B$. In \texttt{CheckBoth.lean} these
+sentences are written separately, using only finite sets, distance,
+cosphericity and the eventual quantifier. The proof term of
+\texttt{CheckBoth.both} is \texttt{JSP530.erdos654} itself. Its first and
+second projections certify each answer without changing definitions.
+
+\paragraph{From the construction to the Lean term.}
+In \texttt{Axes.lean} the two lists are implemented by subsets of signed
+progressions. The horizontal progression contains $2\lceil a/2\rceil$
+sites, of which any $a$ can be kept. The corresponding vertical count is
+$2\lceil b/2\rceil$. Subsets inherit the circle cap and have at most
+the original number of distinct absolute coordinates. This proves the
+strict bound used in \texttt{every\_size}. The explicit ordered lists in
+Section~2 additionally witness equality for that construction.
+
+\paragraph{From the mean to a pin.}
+The formal proof \texttt{density} uses only the sum bound from
+\texttt{erdos\_654\_one\_third} and the class-count identity.
+The total is bounded above by summing the threshold at every site and
+adding $n$ for each site above it. The strict inequality forces the
+filtered set to have positive cardinality. The same constant also gives
+the quadratic defect of Section~3. The file \texttt{paper/ProofMap.md}
+links the steps to the declarations.
+
+\paragraph{Credits.}
+Xiru An prepared the local construction, deductions, integration and
+exposition with OpenAI Codex. The mathematical sources are identified
+on page~1. The following part retains its original authorship.
+
+\clearpage
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Solved Conjectures project}
+\fancyhead[R]{\small Mean gap with arbitrary collinearities}
+\fancyfoot[C]{\thepage}
+\phantomsection
+\addcontentsline{toc}{section}{Part II. The Solved Conjectures mean-gap proof}
+\label{meanstart}
+\begin{center}
+{\large\bfseries Part II}\\[5pt]
+{\Large\bfseries A positive gap for pinned distances\\[3pt]with arbitrary collinearities}\\[6pt]
+Solved Conjectures project \quad WadeDavis research session with Codex
+\end{center}
+\noindent\textit{Editorial note.} The following text is the complete
+\href{\scproof/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md}{upstream manuscript}
+at revision \texttt{3456562bf699}, typeset from the supplied Markdown
+source with links to its Lean files. Its notation is local to this part.
+Copyright \textcopyright\ 2026 Repository contributors. Reproduced
+under the MIT license printed at the end.
+\par\medskip\hrule\medskip
+\begingroup
+\setlength{\emergencystretch}{4em}
+\input{MeanGap}
+\endgroup
+\clearpage
+\section*{License for the reproduced source}
+\addcontentsline{toc}{section}{License for the reproduced source}
+The following notice applies to the reproduced manuscript and the
+bundled Solved Conjectures sources. The adapted crossing-lemma file also
+retains its original Apache 2.0 notice and license.
+\begingroup\small
+\begin{verbatim}
+MIT License
+
+Copyright (c) 2026 Repository contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+\end{verbatim}
+\endgroup
 \end{document}

@@ -1,0 +1,20 @@
+def JSP530.Admissible : Finset ErdosPinnedDistances.Plane → Prop :=
+fun P => ∀ T ⊆ ↑P, T.ncard = 4 → ¬EuclideanGeometry.Cospherical T
+def JSP530.D : Finset ErdosPinnedDistances.Plane → ErdosPinnedDistances.Plane → ℕ :=
+fun P x => (Finset.image (fun y => dist y x) (P.erase x)).card
+@[reducible] def ErdosPinnedDistances.Plane : Type :=
+EuclideanSpace ℝ (Fin 2)
+JSP530.erdos654 :
+  (¬∀ ε > 0,
+        ∀ᶠ (n : ℕ) in Filter.atTop,
+          ∀ (P : Finset ErdosPinnedDistances.Plane),
+            P.card = n → JSP530.Admissible P → ∃ x ∈ P, (1 - ε) * ↑n < ↑(JSP530.D P x)) ∧
+    ∃ c > 0,
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ (P : Finset ErdosPinnedDistances.Plane),
+          P.card = n → JSP530.Admissible P → ∃ x ∈ P, (1 / 3 + c) * ↑n < ↑(JSP530.D P x)
+'JSP530.every_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP530.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosPinnedDistances.erdos_654_one_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP530.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP530.erdos654' depends on axioms: [propext, Classical.choice, Quot.sound]
