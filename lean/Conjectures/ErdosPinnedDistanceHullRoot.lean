@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullRootRanks
-import Conjectures.ErdosPinnedDistanceHullNodeFiber
+module
+public import Conjectures.ErdosPinnedDistanceHullRootRanks
+public import Conjectures.ErdosPinnedDistanceHullNodeFiber
+
+@[expose] public section
+
 
 /-! The simultaneous root direction and rank limits, with one frame for every descendant. -/
 

@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullGeometry
-import Mathlib.Geometry.Euclidean.Circumcenter
+module
+public import Conjectures.ErdosPinnedDistanceHullGeometry
+public import Mathlib.Geometry.Euclidean.Circumcenter
+
+@[expose] public section
+
 
 /-! Every pair of co-farthest sites belongs to a farthest triple. -/
 

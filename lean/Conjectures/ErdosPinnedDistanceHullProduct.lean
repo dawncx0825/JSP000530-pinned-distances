@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullChains
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.MeasureTheory.Constructions.Pi
+module
+public import Conjectures.ErdosPinnedDistanceHullChains
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.MeasureTheory.Constructions.Pi
+
+@[expose] public section
+
 
 /-! Independent uniform sampling of site labels is integration against the product of
 the empirical site laws, including when multiple labels are mapped to one value. -/

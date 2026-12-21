@@ -1,6 +1,10 @@
-import Mathlib.Combinatorics.Enumerative.DoubleCounting
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic
+module
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! Common projection coordinates of two source lines in Appendix B. -/
 

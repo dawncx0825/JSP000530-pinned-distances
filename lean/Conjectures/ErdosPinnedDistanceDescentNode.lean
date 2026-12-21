@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceChainPayoff
-import Conjectures.ErdosPinnedDistanceHullOrder
-import Conjectures.ErdosPinnedDistanceNodeCompact
-import Conjectures.ErdosPinnedDistanceCarrierPinLimit
+module
+public import Conjectures.ErdosPinnedDistanceChainPayoff
+public import Conjectures.ErdosPinnedDistanceHullOrder
+public import Conjectures.ErdosPinnedDistanceNodeCompact
+public import Conjectures.ErdosPinnedDistanceCarrierPinLimit
+
+@[expose] public section
+
 
 /-! A positive-density subsequence of the original sites with inherited rank coordinates.
 The interval width equals its density in the original sets. -/

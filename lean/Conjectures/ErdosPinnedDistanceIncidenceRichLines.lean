@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceST
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceST
+
+@[expose] public section
+
 
 /-! Rich-line estimates and the ordinary Szemerédi–Trotter bound on perpendicular bisectors. -/
 

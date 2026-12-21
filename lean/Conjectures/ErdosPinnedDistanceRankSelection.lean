@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceRankEmpirical
-import Conjectures.ErdosPinnedDistanceRankLimit
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+public import Conjectures.ErdosPinnedDistanceRankEmpirical
+public import Conjectures.ErdosPinnedDistanceRankLimit
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
+
 
 /-! From large expected sample chains to a deterministic closed chain of positive mass. -/
 

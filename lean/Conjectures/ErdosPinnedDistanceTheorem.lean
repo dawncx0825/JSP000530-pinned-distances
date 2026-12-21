@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceDescentStep
-import Conjectures.ErdosPinnedDistanceDescentStop
+module
+public import Conjectures.ErdosPinnedDistanceDescentStep
+public import Conjectures.ErdosPinnedDistanceDescentStop
+
+@[expose] public section
+
 
 /-! Erdős Problem 654, the positive one-third improvement, including arbitrary collinearities. -/
 

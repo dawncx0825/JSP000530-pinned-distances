@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceCompactLaw
-import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceCompactLaw
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+
+@[expose] public section
+
 
 /-! Localization and its normalization on the original compactified weak limit. -/
 

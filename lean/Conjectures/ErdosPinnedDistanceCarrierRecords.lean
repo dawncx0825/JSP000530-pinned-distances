@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistances
-import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
-import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
-import Mathlib.MeasureTheory.Measure.Support
+module
+public import Conjectures.ErdosPinnedDistances
+public import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
+public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+public import Mathlib.MeasureTheory.Measure.Support
+
+@[expose] public section
+
 
 /-! Density points and dyadic record scales for the localization in Appendix C. -/
 

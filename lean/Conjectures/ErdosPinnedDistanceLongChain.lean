@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceRankSplit
-import Conjectures.ErdosPinnedDistanceHullProductWeak
-import Mathlib.Probability.Independence.InfinitePi
+module
+public import Conjectures.ErdosPinnedDistanceRankSplit
+public import Conjectures.ErdosPinnedDistanceHullProductWeak
+public import Mathlib.Probability.Independence.InfinitePi
+
+@[expose] public section
+
 
 /-! A positive linear expected longest-chain length gives a positive-mass closed chain. -/
 

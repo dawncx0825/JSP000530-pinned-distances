@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierSideTests
-import Conjectures.ErdosPinnedDistanceNoFourSequence
-import Conjectures.ErdosPinnedDistanceIncidenceLowLimit
+module
+public import Conjectures.ErdosPinnedDistanceCarrierSideTests
+public import Conjectures.ErdosPinnedDistanceNoFourSequence
+public import Conjectures.ErdosPinnedDistanceIncidenceLowLimit
+
+@[expose] public section
+
 
 /-! Pin–base independence for arbitrary attached coordinates in near-extremal sequences. -/
 

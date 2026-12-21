@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierPieces
-import Conjectures.ErdosPinnedDistanceCarrierProjections
-import Conjectures.ErdosPinnedDistanceCarrierRays
+module
+public import Conjectures.ErdosPinnedDistanceCarrierPieces
+public import Conjectures.ErdosPinnedDistanceCarrierProjections
+public import Conjectures.ErdosPinnedDistanceCarrierRays
+
+@[expose] public section
+
 
 /-! Finite assembly of the common-projection and adjacent-ray bounds. -/
 

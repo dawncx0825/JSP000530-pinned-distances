@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceGrid
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceGrid
+
+@[expose] public section
+
 
 /-! A rank grid for Cartesian products. Each monotone branch of a pair of scalar pins
 visits at most twice the number of coordinate blocks. -/

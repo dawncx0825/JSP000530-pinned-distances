@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceDescentIntervals
-import Conjectures.ErdosPinnedDistanceZoomPayoff
-import Conjectures.ErdosPinnedDistanceHullAtomicMarks
+module
+public import Conjectures.ErdosPinnedDistanceDescentIntervals
+public import Conjectures.ErdosPinnedDistanceZoomPayoff
+public import Conjectures.ErdosPinnedDistanceHullAtomicMarks
+
+@[expose] public section
+
 
 /-! Choose a spatial atom preserving the strict payoff and construct the next raw-site node. -/
 

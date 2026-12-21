@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierAssigned
-import Conjectures.ErdosPinnedDistanceCarrierBalance
+module
+public import Conjectures.ErdosPinnedDistanceCarrierAssigned
+public import Conjectures.ErdosPinnedDistanceCarrierBalance
+
+@[expose] public section
+
 
 /-! Appendix C's loss estimate between unequal source and target populations. -/
 

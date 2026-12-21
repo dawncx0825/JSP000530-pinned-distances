@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullSlabs
+module
+public import Conjectures.ErdosPinnedDistanceHullSlabs
+
+@[expose] public section
+
 
 /-! A linear bound on the overlay of two one-dimensional subdivisions with tied boundaries. -/
 

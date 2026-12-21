@@ -1,7 +1,11 @@
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Tactic
+module
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! Double-sampling estimates for conflict sets in a finite range decomposition. -/
 

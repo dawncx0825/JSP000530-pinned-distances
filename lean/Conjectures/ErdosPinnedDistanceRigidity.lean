@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceCovariance
+module
+public import Conjectures.ErdosPinnedDistanceCovariance
+
+@[expose] public section
+
 
 /-! Impossibility of the nontrivial compact equal-distance limit with all six pair laws
 equal to the product of the site law. This proves the continuous part of the first branch. -/

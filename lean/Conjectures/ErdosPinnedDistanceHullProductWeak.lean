@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullProduct
-import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+module
+public import Conjectures.ErdosPinnedDistanceHullProduct
+public import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+
+@[expose] public section
+
 
 /-! A fixed number of independent copies varies continuously with its common law. -/
 

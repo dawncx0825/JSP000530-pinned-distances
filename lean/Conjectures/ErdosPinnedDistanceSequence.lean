@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceConcentration
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+public import Conjectures.ErdosPinnedDistanceConcentration
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
+
 
 /-! Extracting a near-extremal sequence from failure of the exact headline statement. -/
 

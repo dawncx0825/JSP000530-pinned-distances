@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceLimit
-import Conjectures.ErdosPinnedDistanceParaboloid
+module
+public import Conjectures.ErdosPinnedDistanceLimit
+public import Conjectures.ErdosPinnedDistanceParaboloid
+
+@[expose] public section
+
 
 /-! The critical point identity from the whitened paraboloid lift suffices for the
 contradiction, including singularities of the quartic critical equations. -/

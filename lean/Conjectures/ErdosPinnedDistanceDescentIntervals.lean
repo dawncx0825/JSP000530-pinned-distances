@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceDescentNode
-import Conjectures.ErdosPinnedDistanceHullNodeOrders
+module
+public import Conjectures.ErdosPinnedDistanceDescentNode
+public import Conjectures.ErdosPinnedDistanceHullNodeOrders
+
+@[expose] public section
+
 
 /-! Exact uniform intervals of the inherited rank law after zooming into a spatial atom. -/
 

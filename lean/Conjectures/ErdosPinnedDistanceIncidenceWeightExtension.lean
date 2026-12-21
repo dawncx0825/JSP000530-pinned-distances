@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceCarrierWeights
-import Conjectures.ErdosPinnedDistances
-import Mathlib.Topology.Compactification.OnePoint.Basic
-import Mathlib.Topology.MetricSpace.Bounded
+module
+public import Conjectures.ErdosPinnedDistanceCarrierWeights
+public import Conjectures.ErdosPinnedDistances
+public import Mathlib.Topology.Compactification.OnePoint.Basic
+public import Mathlib.Topology.MetricSpace.Bounded
+
+@[expose] public section
+
 
 /-! The Appendix C weight extends continuously to both compactified coordinates. -/
 

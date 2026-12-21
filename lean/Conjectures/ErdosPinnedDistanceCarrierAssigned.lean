@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierFrames
-import Conjectures.ErdosPinnedDistanceCarrierMarks
+module
+public import Conjectures.ErdosPinnedDistanceCarrierFrames
+public import Conjectures.ErdosPinnedDistanceCarrierMarks
+
+@[expose] public section
+
 
 /-! Map actual marked pin–base pairs to reflected partners on their assigned carriers. -/
 

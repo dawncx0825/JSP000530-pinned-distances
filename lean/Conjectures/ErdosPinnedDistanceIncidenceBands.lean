@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceWeighted
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceWeighted
+
+@[expose] public section
+
 
 /-! Ordered base pairs grouped by their geometric carrier and perpendicular bisector.
 The finite inequalities are the local estimates used for three-base collisions. -/

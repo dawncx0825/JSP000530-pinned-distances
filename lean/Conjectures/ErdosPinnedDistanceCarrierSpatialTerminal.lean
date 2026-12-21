@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierCollisionLimit
-import Conjectures.ErdosPinnedDistanceCarrierPinLimit
-import Conjectures.ErdosPinnedDistanceIncidenceRadialWeights
+module
+public import Conjectures.ErdosPinnedDistanceCarrierCollisionLimit
+public import Conjectures.ErdosPinnedDistanceCarrierPinLimit
+public import Conjectures.ErdosPinnedDistanceIncidenceRadialWeights
+
+@[expose] public section
+
 
 /-! No nonatomic Lipschitz graph can carry positive mass in a spatial weak limit,
 including limits which have mass at infinity. -/

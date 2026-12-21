@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Group.Pointwise.Finset.Basic
-import Mathlib.Tactic
+module
+public import Mathlib.Algebra.Group.Pointwise.Finset.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! Finite popular-midpoint reduction for reflected source–target pairs. -/
 

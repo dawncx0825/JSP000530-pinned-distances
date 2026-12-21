@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceLimit
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.Topology.ContinuousMap.Algebra
+module
+public import Conjectures.ErdosPinnedDistanceLimit
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.Topology.ContinuousMap.Algebra
+
+@[expose] public section
+
 
 /-! The projection calculation for an isotropic continuous lift of the limiting site law. -/
 

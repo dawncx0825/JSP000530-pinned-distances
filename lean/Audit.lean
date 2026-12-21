@@ -1,4 +1,8 @@
-import Solution
+module
+public import Solution
+
+@[expose] public section
+
 #print JSP530.Admissible
 #print JSP530.D
 #print ErdosPinnedDistances.Plane

@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceCarrierDoubling
+module
+public import Conjectures.ErdosPinnedDistanceCarrierDoubling
+
+@[expose] public section
+
 
 /-! Selecting one small-doubling piece on each source line. -/
 

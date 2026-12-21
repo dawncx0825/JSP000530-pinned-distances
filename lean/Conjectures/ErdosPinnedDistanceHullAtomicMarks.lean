@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullMarkedGraph
-import Conjectures.ErdosPinnedDistanceCarrierTerminals
+module
+public import Conjectures.ErdosPinnedDistanceHullMarkedGraph
+public import Conjectures.ErdosPinnedDistanceCarrierTerminals
+
+@[expose] public section
+
 
 /-! For a near-extremal node, all marks are concentrated over spatial atoms. -/
 

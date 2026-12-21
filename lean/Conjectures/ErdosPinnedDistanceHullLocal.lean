@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullTriangles
+module
+public import Conjectures.ErdosPinnedDistanceHullTriangles
+
+@[expose] public section
+
 
 /-! Normalized local-triangle counts control the farthest rank of each sampled hull. -/
 

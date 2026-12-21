@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullRootRanks
-import Mathlib.MeasureTheory.Measure.Tight
+module
+public import Conjectures.ErdosPinnedDistanceHullRootRanks
+public import Mathlib.MeasureTheory.Measure.Tight
+
+@[expose] public section
+
 
 /-! Weakly convergent site attributes give a limiting joint law of independent site
 pairs and their common, unaltered direction label. -/

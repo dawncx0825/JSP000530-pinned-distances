@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceTriangles
-import Conjectures.ErdosPinnedDistanceIncidenceDyadic
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceTriangles
+public import Conjectures.ErdosPinnedDistanceIncidenceDyadic
+
+@[expose] public section
+
 
 /-! The local three-base estimate for arbitrary subsets of pins and bases of a planar
 set with no four cocircular sites. -/

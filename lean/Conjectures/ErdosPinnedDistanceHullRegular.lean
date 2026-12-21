@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullSampling
-import Conjectures.ErdosPinnedDistances
+module
+public import Conjectures.ErdosPinnedDistanceHullSampling
+public import Conjectures.ErdosPinnedDistances
+
+@[expose] public section
+
 
 /-! The fraction of nonregular uniform subsets is negligible for sparse carrier lines. -/
 

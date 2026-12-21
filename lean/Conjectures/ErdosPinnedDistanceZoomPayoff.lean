@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceZoom
-import Conjectures.ErdosPinnedDistanceChainPayoff
-import Conjectures.ErdosPinnedDistanceHullMarkedGraph
-import Mathlib.Probability.ConditionalProbability
+module
+public import Conjectures.ErdosPinnedDistanceZoom
+public import Conjectures.ErdosPinnedDistanceChainPayoff
+public import Conjectures.ErdosPinnedDistanceHullMarkedGraph
+public import Mathlib.Probability.ConditionalProbability
+
+@[expose] public section
+
 
 /-! A positive chain payoff selects one spatial atom and passes to its child rank law. -/
 

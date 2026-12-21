@@ -1,7 +1,11 @@
-import Mathlib.Algebra.Group.Pointwise.Finset.Basic
-import Mathlib.Data.Finset.Sigma
-import Mathlib.Data.Finset.Sort
-import Mathlib.Tactic
+module
+public import Mathlib.Algebra.Group.Pointwise.Finset.Basic
+public import Mathlib.Data.Finset.Sigma
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! The adjacent-ray bound in Appendix B. Each pair of positive rays in consecutive
 directions supplies disjoint sums in the Cartesian product of the two sumsets. -/

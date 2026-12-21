@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceDyadic
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceDyadic
+
+@[expose] public section
+
 
 /-! Finite small- and intermediate-carrier estimates for the coincident-base argument
 in Appendix C. -/

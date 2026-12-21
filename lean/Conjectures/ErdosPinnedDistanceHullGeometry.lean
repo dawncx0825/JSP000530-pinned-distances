@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistances
-import Mathlib.Analysis.Convex.Strict.Extreme
-import Mathlib.Analysis.InnerProductSpace.Convex
+module
+public import Conjectures.ErdosPinnedDistances
+public import Mathlib.Analysis.Convex.Strict.Extreme
+public import Mathlib.Analysis.InnerProductSpace.Convex
+
+@[expose] public section
+
 
 /-! Farthest-site cells and a direct linear bound for their triple vertices. -/
 

@@ -1,8 +1,12 @@
-import Conjectures.ErdosPinnedDistanceHullRankInterval
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.MeasureTheory.Function.Floor
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+public import Conjectures.ErdosPinnedDistanceHullRankInterval
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.MeasureTheory.Function.Floor
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
+
 
 /-! Finite projection ranks, their equally spaced marginal law, and its weak limit. -/
 

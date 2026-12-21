@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierAssembly
-import Conjectures.ErdosPinnedDistanceCarrierMidpoints
+module
+public import Conjectures.ErdosPinnedDistanceCarrierAssembly
+public import Conjectures.ErdosPinnedDistanceCarrierMidpoints
+
+@[expose] public section
+
 
 /-! The finite two-family reflected-partner estimate of Appendix B in scalar line
 coordinates. The constants are explicit and independent of the line populations. -/

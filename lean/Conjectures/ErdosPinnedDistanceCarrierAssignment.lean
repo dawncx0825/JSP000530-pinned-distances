@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierFrames
-import Conjectures.ErdosPinnedDistanceIncidenceOverlap
+module
+public import Conjectures.ErdosPinnedDistanceCarrierFrames
+public import Conjectures.ErdosPinnedDistanceIncidenceOverlap
+
+@[expose] public section
+
 
 /-! Disjoint assigned site sets on the actual large carriers of Appendix C. -/
 

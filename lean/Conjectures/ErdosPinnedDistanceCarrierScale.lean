@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Order.Floor.Semiring
-import Mathlib.Tactic
+module
+public import Mathlib.Algebra.Order.Floor.Semiring
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! Eliminate the auxiliary ray richness via a floor at a fixed fraction of the
 coordinate population scale in Appendix B. -/

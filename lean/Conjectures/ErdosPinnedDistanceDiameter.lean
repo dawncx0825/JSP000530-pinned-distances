@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistances
+module
+public import Conjectures.ErdosPinnedDistances
+
+@[expose] public section
+
 
 /-! Finite-support obstruction from the general-position proof. The proof uses the Gram
 identity for three vectors in the plane to avoid choosing a cyclic order on a convex hull. -/

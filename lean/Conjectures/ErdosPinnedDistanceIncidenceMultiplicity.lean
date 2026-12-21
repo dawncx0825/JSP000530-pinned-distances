@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceGeometry
-import Conjectures.ErdosPinnedDistanceQuadruples
-import Mathlib.Geometry.Euclidean.Projection
+module
+public import Conjectures.ErdosPinnedDistanceGeometry
+public import Conjectures.ErdosPinnedDistanceQuadruples
+public import Mathlib.Geometry.Euclidean.Projection
+
+@[expose] public section
+
 
 /-! Reflected-pair multiplicities on the carriers and axes used in Appendices B and C. -/
 

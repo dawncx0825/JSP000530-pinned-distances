@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierExceptions
-import Conjectures.ErdosPinnedDistanceCarrierObstruction
-import Conjectures.ErdosPinnedDistanceNoFourSequence
+module
+public import Conjectures.ErdosPinnedDistanceCarrierExceptions
+public import Conjectures.ErdosPinnedDistanceCarrierObstruction
+public import Conjectures.ErdosPinnedDistanceNoFourSequence
+
+@[expose] public section
+
 
 /-! Choice of all finite carrier cutoffs on a concrete near-extremal sequence. -/
 

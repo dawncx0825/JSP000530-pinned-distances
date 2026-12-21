@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullOrder
-import Conjectures.ErdosPinnedDistanceHullCoupling
-import Conjectures.ErdosPinnedDistanceHullNodeFiber
+module
+public import Conjectures.ErdosPinnedDistanceHullOrder
+public import Conjectures.ErdosPinnedDistanceHullCoupling
+public import Conjectures.ErdosPinnedDistanceHullNodeFiber
+
+@[expose] public section
+
 
 /-! Raw positive-density subsets inherit the null boundary directions of the root. -/
 

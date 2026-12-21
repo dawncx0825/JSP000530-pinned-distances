@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullPieces
-import Conjectures.ErdosPinnedDistanceHullNeighbors
-import Conjectures.ErdosPinnedDistanceHullOverlay
+module
+public import Conjectures.ErdosPinnedDistanceHullPieces
+public import Conjectures.ErdosPinnedDistanceHullNeighbors
+public import Conjectures.ErdosPinnedDistanceHullOverlay
+
+@[expose] public section
+
 
 /-! Active lower and upper edges form interval families of multiplicity at most four. -/
 

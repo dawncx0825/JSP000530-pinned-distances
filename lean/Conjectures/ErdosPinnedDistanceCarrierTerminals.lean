@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierRankTerminal
-import Conjectures.ErdosPinnedDistanceCarrierSpatialTerminal
+module
+public import Conjectures.ErdosPinnedDistanceCarrierRankTerminal
+public import Conjectures.ErdosPinnedDistanceCarrierSpatialTerminal
+
+@[expose] public section
+
 
 /-! Both terminal obstructions with no requirement of a good circle at early indices. -/
 

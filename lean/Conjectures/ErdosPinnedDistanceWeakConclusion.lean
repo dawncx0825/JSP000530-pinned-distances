@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceWeakLaws
-import Conjectures.ErdosPinnedDistanceWeakCompact
-import Conjectures.ErdosPinnedDistanceRigidity
+module
+public import Conjectures.ErdosPinnedDistanceWeakLaws
+public import Conjectures.ErdosPinnedDistanceWeakCompact
+public import Conjectures.ErdosPinnedDistanceRigidity
+
+@[expose] public section
+
 
 /-! The finite near-extremizers yield the impossible compact limiting law. -/
 

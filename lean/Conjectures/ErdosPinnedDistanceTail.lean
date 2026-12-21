@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceEscape
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Conjectures.ErdosPinnedDistanceIncidenceLocal
+module
+public import Conjectures.ErdosPinnedDistanceEscape
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Conjectures.ErdosPinnedDistanceIncidenceLocal
+
+@[expose] public section
+
 
 /-! Uniform tightness of near-extremizers after rescaling a disk containing a fixed large fraction.
 The tail shrinks geometrically on successive enlargements, up to an error independent of the radius. -/

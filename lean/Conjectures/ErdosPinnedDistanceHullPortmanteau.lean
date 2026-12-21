@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullProduct
-import Mathlib.MeasureTheory.Measure.Portmanteau
-import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+module
+public import Conjectures.ErdosPinnedDistanceHullProduct
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+public import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+
+@[expose] public section
+
 
 /-! Upper semicontinuity of the expected largest chain in a fixed sample. -/
 

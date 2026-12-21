@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullOrder
+module
+public import Conjectures.ErdosPinnedDistanceHullOrder
+
+@[expose] public section
+
 
 /-! Diffuse marks in a limiting rank chain force a compact spatial graph piece. -/
 

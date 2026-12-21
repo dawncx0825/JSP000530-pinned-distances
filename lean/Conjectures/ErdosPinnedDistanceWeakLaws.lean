@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceWeakNormalize
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+module
+public import Conjectures.ErdosPinnedDistanceWeakNormalize
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+
+@[expose] public section
+
 
 /-! Push the retained sites and quadruples into the radius-three disk and compare their laws. -/
 

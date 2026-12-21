@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceTriangles
-import Conjectures.ErdosPinnedDistanceConcentration
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceTriangles
+public import Conjectures.ErdosPinnedDistanceConcentration
+
+@[expose] public section
+
 
 /-! Tail control from the local three-base estimate. -/
 

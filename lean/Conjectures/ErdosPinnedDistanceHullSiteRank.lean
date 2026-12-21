@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullRankGrid
-import Mathlib.Data.Finset.Sort
+module
+public import Conjectures.ErdosPinnedDistanceHullRankGrid
+public import Mathlib.Data.Finset.Sort
+
+@[expose] public section
+
 
 /-! Strict projection order gives an explicit equally spaced empirical rank. -/
 

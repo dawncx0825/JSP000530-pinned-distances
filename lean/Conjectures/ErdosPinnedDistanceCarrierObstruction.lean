@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierComparable
-import Conjectures.ErdosPinnedDistanceCarrierGroupGeometry
+module
+public import Conjectures.ErdosPinnedDistanceCarrierComparable
+public import Conjectures.ErdosPinnedDistanceCarrierGroupGeometry
+
+@[expose] public section
+
 
 /-! The finite marked-carrier contradiction underlying Appendix C. -/
 

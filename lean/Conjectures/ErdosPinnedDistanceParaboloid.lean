@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCritical
-import Conjectures.ErdosPinnedDistances
+module
+public import Conjectures.ErdosPinnedDistanceCritical
+public import Conjectures.ErdosPinnedDistances
+
+@[expose] public section
+
 
 /-! Criticality in the original coordinates. Elimination also handles a nondiagonal quadratic
 part, so diagonalizing the quadratic part is unnecessary in the algebraic proof. -/

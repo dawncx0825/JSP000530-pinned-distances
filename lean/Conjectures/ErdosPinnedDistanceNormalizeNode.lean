@@ -1,8 +1,12 @@
-import Conjectures.ErdosPinnedDistanceTail
-import Conjectures.ErdosPinnedDistanceNoFourSequence
-import Conjectures.ErdosPinnedDistanceDisks
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.MeasureTheory.Measure.Prokhorov
+module
+public import Conjectures.ErdosPinnedDistanceTail
+public import Conjectures.ErdosPinnedDistanceNoFourSequence
+public import Conjectures.ErdosPinnedDistanceDisks
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+
+@[expose] public section
+
 
 /-! A tight normalization of arbitrary no-four-cocircular near-extremal nodes. -/
 

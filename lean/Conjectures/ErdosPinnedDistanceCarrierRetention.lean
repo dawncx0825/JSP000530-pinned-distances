@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceCarrierAssignment
+module
+public import Conjectures.ErdosPinnedDistanceCarrierAssignment
+
+@[expose] public section
+
 
 /-! Removing shared sites and heavily populated directions from large carriers. -/
 

@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullDirectionLaw
+module
+public import Conjectures.ErdosPinnedDistanceHullDirectionLaw
+
+@[expose] public section
+
 
 /-! A limiting coupling of spatial pairs and inherited directions has the exact
 single-site projection fibers required by rank-interval conditioning. -/

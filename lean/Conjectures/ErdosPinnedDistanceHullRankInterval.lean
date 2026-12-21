@@ -1,8 +1,12 @@
-import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import Mathlib.MeasureTheory.Measure.Prod
-import Mathlib.MeasureTheory.Measure.Real
-import Mathlib.Probability.ConditionalProbability
-import Mathlib.Tactic
+module
+public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.Prod
+public import Mathlib.MeasureTheory.Measure.Real
+public import Mathlib.Probability.ConditionalProbability
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! A linearly ordered, uniform rank splits its interval at the masses of spatial fibers. -/
 

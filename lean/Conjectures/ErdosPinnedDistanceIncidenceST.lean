@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceLineDrawing
-import Conjectures.ErdosPinnedDistanceIncidenceBands
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceLineDrawing
+public import Conjectures.ErdosPinnedDistanceIncidenceBands
+
+@[expose] public section
+
 
 /-! Szemerédi–Trotter for genuine affine lines in the Euclidean plane, proved from
 the crossing lemma. Vertical lines are counted separately. -/

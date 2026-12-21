@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullAverages
+module
+public import Conjectures.ErdosPinnedDistanceHullAverages
+
+@[expose] public section
+
 
 /-! A uniform positive hull fraction once the finite error terms are small. -/
 

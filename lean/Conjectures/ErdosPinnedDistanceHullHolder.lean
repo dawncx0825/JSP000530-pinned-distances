@@ -1,6 +1,10 @@
-import Mathlib.Analysis.MeanInequalities
-import Mathlib.Analysis.Convex.SpecificFunctions.Pow
-import Mathlib.Analysis.Convex.Jensen
+module
+public import Mathlib.Analysis.MeanInequalities
+public import Mathlib.Analysis.Convex.SpecificFunctions.Pow
+public import Mathlib.Analysis.Convex.Jensen
+
+@[expose] public section
+
 
 /-! Hölder and Jensen estimates in the exponents used by farthest-site sampling. -/
 

@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceLocalizationDensity
-import Conjectures.ErdosPinnedDistanceIncidenceWeightExtension
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceLocalizationDensity
+public import Conjectures.ErdosPinnedDistanceIncidenceWeightExtension
+
+@[expose] public section
+
 
 /-! Finite pin and base coordinates force all four limiting coordinates to be finite. -/
 

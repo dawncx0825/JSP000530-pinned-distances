@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceConcentration
+module
+public import Conjectures.ErdosPinnedDistanceConcentration
+
+@[expose] public section
+
 
 /-! Counts for ordered quadruples with three good bases, including all ordered projections. -/
 

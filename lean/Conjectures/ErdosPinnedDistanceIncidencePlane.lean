@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceMoment
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceMoment
+
+@[expose] public section
+
 
 /-! Frame coordinates for mixed incidences on an arbitrary line of the Euclidean plane. -/
 

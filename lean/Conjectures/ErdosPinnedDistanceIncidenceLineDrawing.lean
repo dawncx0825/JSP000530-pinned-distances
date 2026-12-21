@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceCrossing
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceCrossing
+
+@[expose] public section
+
 
 /-! Consecutive-site drawing for the incidence graph of ordinary nonvertical lines. -/
 

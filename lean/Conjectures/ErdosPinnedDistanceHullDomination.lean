@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.MeasureTheory.Measure.Prokhorov
-import Mathlib.MeasureTheory.Measure.Sub
+module
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.MeasureTheory.Measure.Sub
+
+@[expose] public section
+
 
 /-! A fixed positive proportion of the root labels dominates the descendant direction law. -/
 

@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceCarrierTerminals
-import Conjectures.ErdosPinnedDistanceChainPayoff
-import Conjectures.ErdosPinnedDistanceHullSpatialGraph
-import Conjectures.ErdosPinnedDistanceHullOrder
+module
+public import Conjectures.ErdosPinnedDistanceCarrierTerminals
+public import Conjectures.ErdosPinnedDistanceChainPayoff
+public import Conjectures.ErdosPinnedDistanceHullSpatialGraph
+public import Conjectures.ErdosPinnedDistanceHullOrder
+
+@[expose] public section
+
 
 /-! The final contradiction when a descending node has a sufficiently short rank box. -/
 

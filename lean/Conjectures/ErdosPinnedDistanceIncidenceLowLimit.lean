@@ -1,9 +1,13 @@
-import Conjectures.ErdosPinnedDistanceIncidenceRichLines
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
-import Mathlib.MeasureTheory.Measure.Portmanteau
-import Mathlib.MeasureTheory.Measure.Prokhorov
-import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceRichLines
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+
+@[expose] public section
+
 
 /-! Low-richness base sides cannot converge to coincident nonatomic labels. The finite
 marked measure counts ordered good quadruples with a specified base pair, divided by

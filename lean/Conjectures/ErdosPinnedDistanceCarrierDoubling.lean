@@ -1,5 +1,9 @@
-import Mathlib.Combinatorics.Additive.PluenneckeRuzsa
-import Mathlib.Tactic
+module
+public import Mathlib.Combinatorics.Additive.PluenneckeRuzsa
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! A dense bipartite reflection graph contains a large piece with small doubling.
 This is the extraction step used for the popular midpoints in Appendix B. -/

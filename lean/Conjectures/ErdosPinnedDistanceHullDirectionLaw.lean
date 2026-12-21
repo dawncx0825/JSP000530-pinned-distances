@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullDomination
-import Conjectures.ErdosPinnedDistanceHullFiber
+module
+public import Conjectures.ErdosPinnedDistanceHullDomination
+public import Conjectures.ErdosPinnedDistanceHullFiber
+
+@[expose] public section
+
 
 /-! The global compact law of normalized independent pair directions controls every
 positive-density sequence of node subsets. -/

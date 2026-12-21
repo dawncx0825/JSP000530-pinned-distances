@@ -1,8 +1,12 @@
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.Probability.StrongLaw
-import Mathlib.Topology.ContinuousMap.SecondCountableSpace
-import Mathlib.Topology.ContinuousMap.Compact
-import Mathlib.MeasureTheory.Measure.Prokhorov
+module
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.Probability.StrongLaw
+public import Mathlib.Topology.ContinuousMap.SecondCountableSpace
+public import Mathlib.Topology.ContinuousMap.Compact
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+
+@[expose] public section
+
 
 /-! Weak convergence of empirical ranks and selection of long comparable samples. -/
 

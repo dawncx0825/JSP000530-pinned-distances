@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierBlocks
-import Conjectures.ErdosPinnedDistanceCarrierFamily
+module
+public import Conjectures.ErdosPinnedDistanceCarrierBlocks
+public import Conjectures.ErdosPinnedDistanceCarrierFamily
+
+@[expose] public section
+
 
 /-! Orientation and population estimates for dyadic families of Euclidean carriers. -/
 

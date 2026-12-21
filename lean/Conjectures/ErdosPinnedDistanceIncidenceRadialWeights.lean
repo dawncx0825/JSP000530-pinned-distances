@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceEmpiricalLocalization
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceEmpiricalLocalization
+
+@[expose] public section
+
 
 /-! The compact weak-limit weight and finite-radius weight in the collision obstruction. -/
 

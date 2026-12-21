@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierEstimate
-import Conjectures.ErdosPinnedDistanceCarrierBalance
-import Conjectures.ErdosPinnedDistanceCarrierScale
+module
+public import Conjectures.ErdosPinnedDistanceCarrierEstimate
+public import Conjectures.ErdosPinnedDistanceCarrierBalance
+public import Conjectures.ErdosPinnedDistanceCarrierScale
+
+@[expose] public section
+
 
 /-! Appendix B for actual Euclidean lines in a no-four-cocircular point set. -/
 

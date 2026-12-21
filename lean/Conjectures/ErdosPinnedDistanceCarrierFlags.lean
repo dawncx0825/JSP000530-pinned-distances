@@ -1,8 +1,12 @@
-import Conjectures.ErdosPinnedDistanceCarrierChains
-import Conjectures.ErdosPinnedDistanceCarrierMarks
-import Conjectures.ErdosPinnedDistanceWeakCounts
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.MeasureTheory.Measure.Portmanteau
+module
+public import Conjectures.ErdosPinnedDistanceCarrierChains
+public import Conjectures.ErdosPinnedDistanceCarrierMarks
+public import Conjectures.ErdosPinnedDistanceWeakCounts
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+
+@[expose] public section
+
 
 /-! The clopen mark flag survives weak limits and transfers the weighted limiting
 event back to the finite mass of entirely unmarked good fibres. -/

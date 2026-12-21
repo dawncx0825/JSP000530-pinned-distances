@@ -1,4 +1,8 @@
-import Solution
+module
+public import Solution
+
+@[expose] public section
+
 
 /- Standalone statement check. From the prepared lean/ directory, run
    lake env lean -DwarningAsError=true /path/to/CheckBoth.lean -/

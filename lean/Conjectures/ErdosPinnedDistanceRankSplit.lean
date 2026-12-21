@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceRankSelection
-import Conjectures.ErdosPinnedDistanceHullPortmanteau
+module
+public import Conjectures.ErdosPinnedDistanceRankSelection
+public import Conjectures.ErdosPinnedDistanceHullPortmanteau
+
+@[expose] public section
+
 
 /-! Decomposing an actual finite sample into a longest chain and its complement. -/
 

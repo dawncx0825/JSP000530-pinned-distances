@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceDescentEnd
-import Conjectures.ErdosPinnedDistanceDescentNode
+module
+public import Conjectures.ErdosPinnedDistanceDescentEnd
+public import Conjectures.ErdosPinnedDistanceDescentNode
+
+@[expose] public section
+
 
 /-! A descending node with a positive chain payoff has width at least the
 separating radius of the fixed neighborhood. -/

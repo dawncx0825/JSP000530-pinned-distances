@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullAverages
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Algebra.Order.Ring.Pow
+module
+public import Conjectures.ErdosPinnedDistanceHullAverages
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Algebra.Order.Ring.Pow
+
+@[expose] public section
+
 
 /-! Compare fixed-size uniform subsets to independent uniform sampled sites. -/
 

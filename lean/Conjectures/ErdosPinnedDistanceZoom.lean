@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceZoomDisks
-import Conjectures.ErdosPinnedDistanceZoomAttributes
+module
+public import Conjectures.ErdosPinnedDistanceZoomDisks
+public import Conjectures.ErdosPinnedDistanceZoomAttributes
+
+@[expose] public section
+
 
 /-! A single atom-child zoom including the conditional law of inherited attributes. -/
 

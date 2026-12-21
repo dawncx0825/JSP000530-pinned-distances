@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistances
-import Mathlib.Topology.Order.Compact
-import Mathlib.Topology.MetricSpace.ProperSpace.Real
+module
+public import Conjectures.ErdosPinnedDistances
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Topology.MetricSpace.ProperSpace.Real
+
+@[expose] public section
+
 
 /-! Existence and nondegeneracy of the smallest disk covering a prescribed number of sites. -/
 

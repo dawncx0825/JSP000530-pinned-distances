@@ -1,5 +1,9 @@
-import Mathlib.Data.Nat.Log
-import Mathlib.Tactic
+module
+public import Mathlib.Data.Nat.Log
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! The finite mass extraction from comparable dyadic carrier groups in Appendix C. -/
 

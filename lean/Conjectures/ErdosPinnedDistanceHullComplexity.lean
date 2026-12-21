@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullActive
+module
+public import Conjectures.ErdosPinnedDistanceHullActive
+
+@[expose] public section
+
 
 /-! A linear bound for the actual clipped farthest-site pieces on the ambient pins. -/
 

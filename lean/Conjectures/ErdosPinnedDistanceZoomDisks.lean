@@ -1,8 +1,12 @@
-import Conjectures.ErdosPinnedDistanceNormalizeNode
-import Conjectures.ErdosPinnedDistanceAtomChildren
-import Conjectures.ErdosPinnedDistanceAtomMass
-import Conjectures.ErdosPinnedDistanceCarrierPinLimit
-import Conjectures.ErdosPinnedDistanceHullRootRanks
+module
+public import Conjectures.ErdosPinnedDistanceNormalizeNode
+public import Conjectures.ErdosPinnedDistanceAtomChildren
+public import Conjectures.ErdosPinnedDistanceAtomMass
+public import Conjectures.ErdosPinnedDistanceCarrierPinLimit
+public import Conjectures.ErdosPinnedDistanceHullRootRanks
+
+@[expose] public section
+
 
 /-! Shrinking children of an atom inherit the no-four near-extremal estimates. -/
 

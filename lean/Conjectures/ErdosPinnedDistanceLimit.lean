@@ -1,9 +1,13 @@
-import Conjectures.ErdosPinnedDistanceDiameter
-import Conjectures.ErdosPinnedDistanceGeometry
-import Mathlib.MeasureTheory.Measure.Support
-import Mathlib.Analysis.Normed.Lp.MeasurableSpace
-import Mathlib.MeasureTheory.Measure.Prod
-import Mathlib.Dynamics.Ergodic.MeasurePreserving
+module
+public import Conjectures.ErdosPinnedDistanceDiameter
+public import Conjectures.ErdosPinnedDistanceGeometry
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.Analysis.Normed.Lp.MeasurableSpace
+public import Mathlib.MeasureTheory.Measure.Prod
+public import Mathlib.Dynamics.Ergodic.MeasurePreserving
+
+@[expose] public section
+
 
 /-! Support obstructions for the equal-distance, pairwise independent limiting law. -/
 

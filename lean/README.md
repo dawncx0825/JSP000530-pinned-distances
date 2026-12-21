@@ -1,3 +1,5 @@
+This branch uses Lean module headers and the combined comparison target `Erdos654.both`. The historical notes below describe version 2. For Palomar use `lake build Challenge Solution`. The integrity script now reverses the header changes before comparing hashes.
+
 # Verifying Erdős 654 in Lean 4
 
 [Combined theorem](Solution.lean#L94) · [Statement comparison](CheckBoth.lean) · [Audit](Audit.lean) · [Proof map](../paper/ProofMap.md) · [Provenance](../NOTICE.md)

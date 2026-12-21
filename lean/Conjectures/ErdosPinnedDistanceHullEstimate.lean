@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullMoments
-import Conjectures.ErdosPinnedDistanceHullComplexity
+module
+public import Conjectures.ErdosPinnedDistanceHullMoments
+public import Conjectures.ErdosPinnedDistanceHullComplexity
+
+@[expose] public section
+
 
 /-! The double-sampling conflict moments for the actual farthest-site cells. -/
 

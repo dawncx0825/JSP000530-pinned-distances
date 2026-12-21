@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceWeakConclusion
-import Conjectures.ErdosPinnedDistanceSequence
+module
+public import Conjectures.ErdosPinnedDistanceWeakConclusion
+public import Conjectures.ErdosPinnedDistanceSequence
+
+@[expose] public section
+
 
 /-! Erdős's 1987 general-position assertions (3) and (5), with no restriction on circles. -/
 

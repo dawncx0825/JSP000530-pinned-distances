@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceSupport
+module
+public import Conjectures.ErdosPinnedDistanceSupport
+
+@[expose] public section
+
 
 /-! A nontrivial limiting law cannot have its paraboloid lift contained in an affine plane.
 This removes the singular covariance case before whitening. -/

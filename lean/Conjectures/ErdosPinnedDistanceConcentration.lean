@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceQuadruples
+module
+public import Conjectures.ErdosPinnedDistanceQuadruples
+
+@[expose] public section
+
 
 /-! Finite pair-marginal discrepancies and the threefold disk enlargement used for tightness. -/
 

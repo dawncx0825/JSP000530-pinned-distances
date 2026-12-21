@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullLocal
-import Conjectures.ErdosPinnedDistanceHullRanks
-import Conjectures.ErdosPinnedDistanceHullRegular
+module
+public import Conjectures.ErdosPinnedDistanceHullLocal
+public import Conjectures.ErdosPinnedDistanceHullRanks
+public import Conjectures.ErdosPinnedDistanceHullRegular
+
+@[expose] public section
+
 
 /-! A finite inequality relating the farthest-site rank, the local incidence bound,
 and the expected number of hull vertices in a half sample. -/

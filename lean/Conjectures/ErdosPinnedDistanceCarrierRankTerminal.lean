@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceCarrierCollisionLimit
-import Conjectures.ErdosPinnedDistanceCarrierPinLimit
-import Conjectures.ErdosPinnedDistanceCarrierRankFlags
-import Conjectures.ErdosPinnedDistanceHullRootRanks
+module
+public import Conjectures.ErdosPinnedDistanceCarrierCollisionLimit
+public import Conjectures.ErdosPinnedDistanceCarrierPinLimit
+public import Conjectures.ErdosPinnedDistanceCarrierRankFlags
+public import Conjectures.ErdosPinnedDistanceHullRootRanks
+
+@[expose] public section
+
 
 /-! The high-mass rank-chain obstruction for inherited sector ranks. -/
 

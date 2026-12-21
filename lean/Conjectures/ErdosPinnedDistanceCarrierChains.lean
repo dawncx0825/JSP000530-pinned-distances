@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceQuadruples
+module
+public import Conjectures.ErdosPinnedDistanceQuadruples
+
+@[expose] public section
+
 
 /-! The double-sector obstruction in the arbitrary-collinearity proof. In coordinates
 with the sector axis horizontal, the argument works up to Lipschitz constant one. -/

@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceRichLines
-import Conjectures.ErdosPinnedDistanceIncidenceTriangles
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceRichLines
+public import Conjectures.ErdosPinnedDistanceIncidenceTriangles
+
+@[expose] public section
+
 
 /-! Sites on more than one large carrier, and the four possible marked labels. -/
 

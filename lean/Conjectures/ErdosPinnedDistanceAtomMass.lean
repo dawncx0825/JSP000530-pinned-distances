@@ -1,7 +1,11 @@
-import Mathlib.MeasureTheory.Measure.Portmanteau
-import Mathlib.MeasureTheory.Measure.Regular
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Tactic
+module
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! Simultaneous control of a shrinking child disk and its threefold enlargement. -/
 

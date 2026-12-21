@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullRoot
-import Conjectures.ErdosPinnedDistanceNoFourSequence
-import Conjectures.ErdosPinnedDistanceLongChain
+module
+public import Conjectures.ErdosPinnedDistanceHullRoot
+public import Conjectures.ErdosPinnedDistanceNoFourSequence
+public import Conjectures.ErdosPinnedDistanceLongChain
+
+@[expose] public section
+
 
 /-! A closed positive-mass rank chain for every near-extremal nonempty sequence. -/
 

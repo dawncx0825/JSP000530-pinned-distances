@@ -1,3 +1,7 @@
+## Palomar verification edition
+
+Use the `lean/` project with `lake exe cache get` and `lake build Challenge Solution`. [Challenge](lean/Challenge.lean) states the two questions together with one isolated placeholder. [Solution](lean/Solution.lean) proves the expanded statement as `Erdos654.both` via the original `JSP530.erdos654`. The [source record](NOTICE.md) explains the Lean module port. Line references and local audit logs below describe the [original edition](https://github.com/dawncx0825/JSP000530-pinned-distances/tree/99831446a7842b895c0b116f8b377c06d7bee8f8).
+
 # A Unified Lean 4 Formalization of Both Questions in Erdős 654
 
 **Xiru An** · [JSP-000530](https://github.com/TheJustinSunPrize/awards/pull/5877) · [Erdős 654](https://www.erdosproblems.com/654) · Version 2 · 20 December 2026 · [中文说明](README.zh-CN.md)

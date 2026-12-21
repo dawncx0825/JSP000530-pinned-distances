@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullDirections
-import Mathlib.MeasureTheory.Measure.Prod
-import Mathlib.MeasureTheory.Measure.Portmanteau
+module
+public import Conjectures.ErdosPinnedDistanceHullDirections
+public import Mathlib.MeasureTheory.Measure.Prod
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+
+@[expose] public section
+
 
 /-! Pair directions at a node exclude spatial ties outside each positive-mass atom. -/
 

@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceIncidence
-import Mathlib.FieldTheory.RatFunc.AsPolynomial
-import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+module
+public import Conjectures.ErdosPinnedDistanceIncidence
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+public import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+
+@[expose] public section
+
 
 /-! Algebraic rigidity of the two-coordinate curves in Appendix A. The discriminant of
 the quadratic pin equation recovers the pole and positive residue. -/

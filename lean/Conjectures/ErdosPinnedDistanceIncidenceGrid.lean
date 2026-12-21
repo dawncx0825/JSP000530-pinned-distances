@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceIntersections
-import Mathlib.Data.Nat.Choose.Bounds
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceIntersections
+public import Mathlib.Data.Nat.Choose.Bounds
+
+@[expose] public section
+
 
 /-! Grid cells for the Cartesian incidence estimate in Appendix A. -/
 

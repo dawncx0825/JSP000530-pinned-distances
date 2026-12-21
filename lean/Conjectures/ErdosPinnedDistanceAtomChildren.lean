@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistances
+module
+public import Conjectures.ErdosPinnedDistances
+
+@[expose] public section
+
 
 /-! An explicit boundary-error estimate for conditioning inside a child disk. -/
 

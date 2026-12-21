@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullFrames
-import Conjectures.ErdosPinnedDistanceIncidenceLocal
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+public import Conjectures.ErdosPinnedDistanceHullFrames
+public import Conjectures.ErdosPinnedDistanceIncidenceLocal
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+
+@[expose] public section
+
 
 /-! Uniform positive hull density for every fixed large sample size in a sparse-line,
 near-extremal sequence of sets with no four cocircular sites. -/

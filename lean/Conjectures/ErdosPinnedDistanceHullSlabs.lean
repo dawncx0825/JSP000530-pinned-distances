@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullGeometry
+module
+public import Conjectures.ErdosPinnedDistanceHullGeometry
+
+@[expose] public section
+
 
 /-! Vertical pieces of an intersection of affine half-planes admit bounded defining sets. -/
 

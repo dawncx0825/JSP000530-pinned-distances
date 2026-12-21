@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceLocalizationTail
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceLocalizationTail
+
+@[expose] public section
+
 
 /-! Simultaneous concentration of all four weighted coordinates on a dense graph piece. -/
 

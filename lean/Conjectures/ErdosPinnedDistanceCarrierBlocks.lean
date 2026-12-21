@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceCarrierGroups
+module
+public import Conjectures.ErdosPinnedDistanceCarrierGroups
+
+@[expose] public section
+
 
 /-! Dyadic blocks of actual positive-density comparable carrier pairs. -/
 

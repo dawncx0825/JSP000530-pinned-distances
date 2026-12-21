@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceCarrierFlags
+module
+public import Conjectures.ErdosPinnedDistanceCarrierFlags
+
+@[expose] public section
+
 
 /-! The limiting rank tie on a nearly full closed chain in the arbitrary-collinearity proof. -/
 

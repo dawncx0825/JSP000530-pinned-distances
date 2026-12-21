@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullSpatialGraph
-import Conjectures.ErdosPinnedDistanceNormalizeNode
+module
+public import Conjectures.ErdosPinnedDistanceHullSpatialGraph
+public import Conjectures.ErdosPinnedDistanceNormalizeNode
+
+@[expose] public section
+
 
 /-! The original rank labels preserve both spatial orders under every node normalization. -/
 

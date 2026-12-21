@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceLimit
-import Mathlib.MeasureTheory.Measure.Prokhorov
-import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
-import Mathlib.MeasureTheory.Measure.Portmanteau
+module
+public import Conjectures.ErdosPinnedDistanceLimit
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+
+@[expose] public section
+
 
 /-! Weak extraction on the fixed compact disk after deleting escaping sites and quadruples. -/
 

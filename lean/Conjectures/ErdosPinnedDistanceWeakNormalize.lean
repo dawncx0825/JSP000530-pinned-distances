@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceWeakCounts
-import Conjectures.ErdosPinnedDistanceDisks
+module
+public import Conjectures.ErdosPinnedDistanceWeakCounts
+public import Conjectures.ErdosPinnedDistanceDisks
+
+@[expose] public section
+
 
 /-! Crop after normalization at the smallest two-thirds disk. The discarded quadruples have
 vanishing density; every disk of half the normalizing radius still contains at most three

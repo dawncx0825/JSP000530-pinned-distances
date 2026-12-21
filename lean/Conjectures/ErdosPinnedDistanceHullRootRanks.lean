@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullRankBridge
-import Conjectures.ErdosPinnedDistanceHullSiteRank
-import Conjectures.ErdosPinnedDistanceHullDirectionLaw
+module
+public import Conjectures.ErdosPinnedDistanceHullRankBridge
+public import Conjectures.ErdosPinnedDistanceHullSiteRank
+public import Conjectures.ErdosPinnedDistanceHullDirectionLaw
+
+@[expose] public section
+
 
 /-! Canonical coordinate ranks in one common sector at the root. -/
 

@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistance
-import Conjectures.ErdosPinnedDistanceIncidencePlane
+module
+public import Conjectures.ErdosPinnedDistance
+public import Conjectures.ErdosPinnedDistanceIncidencePlane
+
+@[expose] public section
+
 
 /-! Near-extremal sequences and uniform vanishing of the maximum line fraction. -/
 

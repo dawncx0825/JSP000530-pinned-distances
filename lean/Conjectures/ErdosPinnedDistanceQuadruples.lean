@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistances
+module
+public import Conjectures.ErdosPinnedDistances
+
+@[expose] public section
+
 
 /-! Counting the ordered quadruples in the first section of the pinned-distance proofs. -/
 

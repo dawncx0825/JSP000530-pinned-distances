@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullMarkedRoot
-import Mathlib.MeasureTheory.Measure.Regular
-import Mathlib.Topology.MetricSpace.Thickening
+module
+public import Conjectures.ErdosPinnedDistanceHullMarkedRoot
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
+
 
 /-! Single-atom descent for a positive-mass chain. The same neighborhood and the same
 linear inequality are used at every depth. -/

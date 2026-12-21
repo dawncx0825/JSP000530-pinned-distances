@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistances
-import Mathlib.Geometry.Euclidean.Sphere.Basic
+module
+public import Conjectures.ErdosPinnedDistances
+public import Mathlib.Geometry.Euclidean.Sphere.Basic
+
+@[expose] public section
+
 
 /-! Charging pin–base pairs on a line to exceptional pairs or mixed isosceles triples.
 The rational parametrization at the end is for a horizontal carrier, as in Appendix A. -/

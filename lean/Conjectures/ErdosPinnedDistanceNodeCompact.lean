@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceNormalizeNode
-import Conjectures.ErdosPinnedDistanceHullRootRanks
-import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
-import Mathlib.MeasureTheory.Measure.Portmanteau
+module
+public import Conjectures.ErdosPinnedDistanceNormalizeNode
+public import Conjectures.ErdosPinnedDistanceHullRootRanks
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+
+@[expose] public section
+
 
 /-! Tight rescaling of a near-extremal node with inherited compact ranks. -/
 

@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullEstimate
-import Conjectures.ErdosPinnedDistanceHullHolder
-import Conjectures.ErdosPinnedDistanceQuadruples
+module
+public import Conjectures.ErdosPinnedDistanceHullEstimate
+public import Conjectures.ErdosPinnedDistanceHullHolder
+public import Conjectures.ErdosPinnedDistanceQuadruples
+
+@[expose] public section
+
 
 /-! Farther-than-sample good pin–base pairs supply complete triples in the conflict set. -/
 

@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceCarrierWeights
-import Conjectures.ErdosPinnedDistanceCarrierRecords
-import Mathlib.MeasureTheory.Measure.WithDensity
-import Mathlib.MeasureTheory.Measure.Prod
+module
+public import Conjectures.ErdosPinnedDistanceCarrierWeights
+public import Conjectures.ErdosPinnedDistanceCarrierRecords
+public import Mathlib.MeasureTheory.Measure.WithDensity
+public import Mathlib.MeasureTheory.Measure.Prod
+
+@[expose] public section
+
 
 /-! The normalization of the weighted four-site law in Appendix C. -/
 

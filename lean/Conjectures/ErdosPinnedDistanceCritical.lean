@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Tactic
+module
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! Classification of the critical set after translation and orthogonal diagonalization of the
 quartic in the paraboloid-lift proof. Coordinates are the two real entries after that change. -/

@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceCarrierExceptions
+module
+public import Conjectures.ErdosPinnedDistanceCarrierExceptions
+
+@[expose] public section
+
 
 /-! Weighted tests of the three base sides among the wholly unmarked good samples. -/
 

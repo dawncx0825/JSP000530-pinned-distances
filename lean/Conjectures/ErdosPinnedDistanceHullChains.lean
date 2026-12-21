@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullIndependent
-import Conjectures.ErdosPinnedDistanceHullUniform
-import Conjectures.ErdosPinnedDistanceHullSectors
+module
+public import Conjectures.ErdosPinnedDistanceHullIndependent
+public import Conjectures.ErdosPinnedDistanceHullUniform
+public import Conjectures.ErdosPinnedDistanceHullSectors
+
+@[expose] public section
+
 
 /-! Transfer the uniform convex-hull density to the longest comparable subsequence of
 independently sampled site labels, with a single sector at unbounded sample sizes. -/

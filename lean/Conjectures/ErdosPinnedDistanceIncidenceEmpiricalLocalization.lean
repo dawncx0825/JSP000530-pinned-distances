@@ -1,7 +1,11 @@
-import Conjectures.ErdosPinnedDistanceIncidenceCompactWeight
-import Conjectures.ErdosPinnedDistanceWeakCounts
-import Conjectures.ErdosPinnedDistanceWeakEmpirical
-import Mathlib.MeasureTheory.Measure.Portmanteau
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceCompactWeight
+public import Conjectures.ErdosPinnedDistanceWeakCounts
+public import Conjectures.ErdosPinnedDistanceWeakEmpirical
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+
+@[expose] public section
+
 
 /-! Localization in an attached empirical limit, allowing extra variables such as ranks. -/
 

@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceCarrierWeights
-import Conjectures.ErdosPinnedDistanceQuadruples
+module
+public import Conjectures.ErdosPinnedDistanceCarrierWeights
+public import Conjectures.ErdosPinnedDistanceQuadruples
+
+@[expose] public section
+
 
 /-! Marked-base and clipping estimates for the actual radius fibres in Appendix C. -/
 

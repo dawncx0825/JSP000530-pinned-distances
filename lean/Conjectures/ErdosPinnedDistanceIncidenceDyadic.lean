@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceRichLines
-import Mathlib.Analysis.MeanInequalitiesPow
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceRichLines
+public import Mathlib.Analysis.MeanInequalitiesPow
+
+@[expose] public section
+
 
 /-! Summing the finite carrier bands. Grouping consecutive powers of eight makes their
 cube roots form an ordinary geometric progression. -/

@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierTerminalScale
-import Conjectures.ErdosPinnedDistanceCarrierSideTests
-import Conjectures.ErdosPinnedDistanceIncidenceLowLimit
+module
+public import Conjectures.ErdosPinnedDistanceCarrierTerminalScale
+public import Conjectures.ErdosPinnedDistanceCarrierSideTests
+public import Conjectures.ErdosPinnedDistanceIncidenceLowLimit
+
+@[expose] public section
+
 
 /-! A positive limiting weight cannot concentrate on a closed independent-null
 base-pair event. This transfers both graph collisions and either rank-coordinate tie. -/

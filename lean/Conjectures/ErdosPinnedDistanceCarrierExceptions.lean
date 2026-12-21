@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierRetention
-import Conjectures.ErdosPinnedDistanceCarrierFlags
-import Conjectures.ErdosPinnedDistanceIncidenceCoincidences
+module
+public import Conjectures.ErdosPinnedDistanceCarrierRetention
+public import Conjectures.ErdosPinnedDistanceCarrierFlags
+public import Conjectures.ErdosPinnedDistanceIncidenceCoincidences
+
+@[expose] public section
+
 
 /-! Concrete counting bound for wholly unmarked good circles with a specified rich side. -/
 

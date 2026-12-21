@@ -1,8 +1,12 @@
-import Mathlib.Analysis.Real.Cardinality
-import Conjectures.ErdosPinnedDistanceHullFrames
-import Conjectures.ErdosPinnedDistanceHullSectors
-import Conjectures.ErdosPinnedDistanceLimit
-import Mathlib.MeasureTheory.Measure.Typeclasses.SFinite
+module
+public import Mathlib.Analysis.Real.Cardinality
+public import Conjectures.ErdosPinnedDistanceHullFrames
+public import Conjectures.ErdosPinnedDistanceHullSectors
+public import Conjectures.ErdosPinnedDistanceLimit
+public import Mathlib.MeasureTheory.Measure.Typeclasses.SFinite
+
+@[expose] public section
+
 
 /-! A single orthonormal frame avoids all finite ties and all limiting direction atoms. -/
 

@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceMultiplicity
-import Mathlib.Analysis.MeanInequalities
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceMultiplicity
+public import Mathlib.Analysis.MeanInequalities
+
+@[expose] public section
+
 
 /-! The local weighted point-line estimate in the arbitrary-collinearity proof. The
 unweighted Szemerédi–Trotter estimate is an explicit hypothesis on the line family. -/

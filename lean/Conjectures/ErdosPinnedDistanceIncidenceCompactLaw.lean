@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceCompactCircles
-import Mathlib.Topology.Compactification.OnePoint.Sphere
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceCompactCircles
+public import Mathlib.Topology.Compactification.OnePoint.Sphere
+
+@[expose] public section
+
 
 /-! The finite part of a compactified limiting law has the exact rectangle identities
 needed by the localization theorem, even when the site law loses mass at infinity. -/

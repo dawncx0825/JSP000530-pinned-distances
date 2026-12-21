@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceCurves
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceCurves
+
+@[expose] public section
+
 
 /-! An elementary uniform bound for the intersections of the real parametrized curves
 from Appendix A. The polynomial uses displacement from the first pole as coordinate. -/

@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullRootRanks
-import Conjectures.ErdosPinnedDistanceCarrierChains
-import Mathlib.MeasureTheory.Measure.Regular
+module
+public import Conjectures.ErdosPinnedDistanceHullRootRanks
+public import Conjectures.ErdosPinnedDistanceCarrierChains
+public import Mathlib.MeasureTheory.Measure.Regular
+
+@[expose] public section
+
 
 /-! A sector-comparable spatial marginal lies on a graph of Lipschitz constant one half
 in an explicit orthonormal coordinate system. -/

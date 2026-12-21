@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceST
-import Mathlib.Geometry.Euclidean.Sphere.Basic
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceST
+public import Mathlib.Geometry.Euclidean.Sphere.Basic
+
+@[expose] public section
+
 
 /-! Local three-base counts and collisions at intersections of rich carriers. -/
 

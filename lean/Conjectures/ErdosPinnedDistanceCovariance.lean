@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceLiftSpan
-import Conjectures.ErdosPinnedDistanceMoments
-import Mathlib.Analysis.Matrix.Order
+module
+public import Conjectures.ErdosPinnedDistanceLiftSpan
+public import Conjectures.ErdosPinnedDistanceMoments
+public import Mathlib.Analysis.Matrix.Order
+
+@[expose] public section
+
 
 /-! Nondegeneracy and whitening of the actual centered paraboloid lift. -/
 

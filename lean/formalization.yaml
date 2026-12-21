@@ -1,0 +1,56 @@
+version: v0.4
+project:
+  name: Erdős 654. Both pinned-distance questions in the Euclidean plane
+  description: For finite sets with no four concyclic points, the almost-all assertion fails, while the
+    one-third bound admits a uniform positive improvement. We combine a parity construction for each cardinality
+    with a density deduction from the Solved Conjectures mean-gap theorem. The latter is a bundled dependency
+    with its original credits and adapted module headers. The proof and its sources are described in the
+    companion manuscript. Neither historical answer is claimed as a new discovery.
+  authors:
+  - Xiru An
+  responsible_maintainers:
+  - Xiru An
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+sources:
+- title: A Unified Lean 4 Formalization of Both Questions in Erdős 654
+  id: https://github.com/dawncx0825/JSP000530-pinned-distances/blob/99831446a7842b895c0b116f8b377c06d7bee8f8/paper/main.pdf
+  relationship: formalizes
+- title: Feng et al., Remark 3.1 and Theorem 3
+  id: https://arxiv.org/abs/2601.22401v3
+  relationship: adapts
+- title: Solved Conjectures, arbitrary collinearities and the positive mean gap
+  id: https://github.com/1337isnot1337/solved-conjectures/blob/3456562bf6997ea7fb9ecf439e1670c872ece665/results/erdos-general-position-pinned-distances/ARBITRARY-COLLINEARITIES.md
+  relationship: background
+related_formalizations:
+- id: https://github.com/dawncx0825/JSP000530-pinned-distances/tree/99831446a7842b895c0b116f8b377c06d7bee8f8
+  relationship: adapts
+  note: Combined proof including the all-size construction, density deduction and source records.
+- id: https://github.com/1337isnot1337/solved-conjectures/tree/3456562bf6997ea7fb9ecf439e1670c872ece665
+  relationship: builds-on
+  note: The complete 150-module positive mean-gap dependency, ported to the Lean module system. See NOTICE.md
+    for MIT and Apache attribution.
+- id: https://github.com/google-deepmind/formal-conjectures/blob/ecc6eb8fff91580c0a16ad135adae1d1323b2c35/FormalConjectures/ErdosProblems/654.lean
+  relationship: other
+  note: Source of the two question statements.
+- id: https://github.com/TheJustinSunPrize/awards/pull/348
+  relationship: other
+  note: Earlier even and odd construction credited to ketianzhang1-lang.
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Xiru An directed the development. OpenAI Codex assisted with the proof search, code generation,
+      module adaptation, testing and documentation. Earlier work is credited separately.
+review:
+  status: The original development was checked locally. This verification edition adds an independent
+    comparison statement. No independent human review is claimed.
+alignment:
+  namespace: Erdos654
+  statements:
+  - source: Erdős problem 654, parts i and ii
+    lean: Erdos654.both
+    module: Solution
+    status: proved

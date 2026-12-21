@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceIncidenceBlocks
-import Mathlib.Algebra.Order.Chebyshev
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceBlocks
+public import Mathlib.Algebra.Order.Chebyshev
+
+@[expose] public section
+
 
 /-! The second moment converts the Cartesian curve estimate into an estimate for
 mixed incidences on a line, in axis coordinates. -/

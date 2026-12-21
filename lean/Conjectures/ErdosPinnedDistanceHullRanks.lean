@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullSampling
-import Conjectures.ErdosPinnedDistances
+module
+public import Conjectures.ErdosPinnedDistanceHullSampling
+public import Conjectures.ErdosPinnedDistances
+
+@[expose] public section
+
 
 /-! Farthest ranks in uniform subsets, with an explicit lower bound in the presence of ties. -/
 

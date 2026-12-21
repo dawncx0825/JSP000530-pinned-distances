@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction
+module
+public import Mathlib.MeasureTheory.Measure.ProbabilityMeasure
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Integral.BoundedContinuousFunction
+
+@[expose] public section
+
 
 /-! Uniform sampling of a finite indexed family, allowing repeated values. -/
 

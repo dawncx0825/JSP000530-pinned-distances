@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistances
-import Mathlib.Geometry.Euclidean.Circumcenter
+module
+public import Conjectures.ErdosPinnedDistances
+public import Mathlib.Geometry.Euclidean.Circumcenter
+
+@[expose] public section
+
 
 /-! Carrier lines in the arbitrary-collinearity proof and the circle obstruction in the
 general-position proof. -/

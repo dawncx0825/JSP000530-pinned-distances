@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceHullGeometry
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Analysis.Convex.Topology
+module
+public import Conjectures.ErdosPinnedDistanceHullGeometry
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Analysis.Convex.Topology
+
+@[expose] public section
+
 
 /-! Eight supporting-normal sectors give eight coordinatewise chain orders on the hull. -/
 

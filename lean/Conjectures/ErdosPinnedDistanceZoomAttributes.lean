@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceIncidenceCompactLaw
-import Conjectures.ErdosPinnedDistanceHullDomination
-import Conjectures.ErdosPinnedDistanceHullRootRanks
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceCompactLaw
+public import Conjectures.ErdosPinnedDistanceHullDomination
+public import Conjectures.ErdosPinnedDistanceHullRootRanks
+
+@[expose] public section
+
 
 /-! Weak conditioning on a spatial atom preserves the original attached attributes. -/
 

@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullPortmanteau
-import Conjectures.ErdosPinnedDistanceHullProductWeak
+module
+public import Conjectures.ErdosPinnedDistanceHullPortmanteau
+public import Conjectures.ErdosPinnedDistanceHullProductWeak
+
+@[expose] public section
+
 
 /-! Positive expected chains in fixed independent samples from the limiting rank law. -/
 

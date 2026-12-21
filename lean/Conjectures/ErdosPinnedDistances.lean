@@ -1,7 +1,11 @@
-import Mathlib.Geometry.Euclidean.PerpBisector
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
-import Mathlib.Tactic
+module
+public import Mathlib.Geometry.Euclidean.PerpBisector
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+public import Mathlib.Tactic
+
+@[expose] public section
+
 
 /-! Finite counting and stability for Erdős's one-third pinned-distance problem. -/
 

@@ -1,6 +1,10 @@
-import Conjectures.ErdosPinnedDistanceCarrierMidpoints
-import Conjectures.ErdosPinnedDistanceCarrierRays
-import Conjectures.ErdosPinnedDistanceIncidenceMultiplicity
+module
+public import Conjectures.ErdosPinnedDistanceCarrierMidpoints
+public import Conjectures.ErdosPinnedDistanceCarrierRays
+public import Conjectures.ErdosPinnedDistanceIncidenceMultiplicity
+
+@[expose] public section
+
 
 /-! Actual Euclidean carrier lines supply the scalar projection assumptions. -/
 

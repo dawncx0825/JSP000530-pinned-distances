@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullSlabs
+module
+public import Conjectures.ErdosPinnedDistanceHullSlabs
+
+@[expose] public section
+
 
 /-! Clipped farthest-site vertical pieces, their conflict sets, coverage and deletion certificates. -/
 

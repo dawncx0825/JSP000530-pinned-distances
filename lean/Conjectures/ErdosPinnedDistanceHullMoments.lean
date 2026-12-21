@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceHullSampling
+module
+public import Conjectures.ErdosPinnedDistanceHullSampling
+
+@[expose] public section
+
 
 /-! The full and half sample conflict moments, with explicit finite-population constants. -/
 

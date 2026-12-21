@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceIncidenceLocalization
+module
+public import Conjectures.ErdosPinnedDistanceIncidenceLocalization
+
+@[expose] public section
+
 
 /-! Dyadic shell estimates for the localized pin law. -/
 

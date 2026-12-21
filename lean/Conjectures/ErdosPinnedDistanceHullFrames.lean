@@ -1,5 +1,9 @@
-import Conjectures.ErdosPinnedDistanceHullProportion
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+public import Conjectures.ErdosPinnedDistanceHullProportion
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
+
 
 /-! A finite configuration can be put in a generic orthogonal frame without changing its
 circle multiplicities, irregular-sample count, exceptional pairs, or sampled hull sizes. -/

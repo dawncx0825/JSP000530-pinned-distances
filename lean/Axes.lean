@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistances
+module
+public import Conjectures.ErdosPinnedDistances
+
+@[expose] public section
+
 
 /- A parity version of Feng et al., arXiv:2601.22401v3, Theorem 3.
    The two axes carry nonzero even and odd integers, respectively. -/

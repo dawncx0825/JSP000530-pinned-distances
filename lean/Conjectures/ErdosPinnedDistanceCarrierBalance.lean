@@ -1,4 +1,8 @@
-import Conjectures.ErdosPinnedDistanceCarrierFrames
+module
+public import Conjectures.ErdosPinnedDistanceCarrierFrames
+
+@[expose] public section
+
 
 /-! Bound the matched pairs lost by requiring comparable carrier populations. -/
 
