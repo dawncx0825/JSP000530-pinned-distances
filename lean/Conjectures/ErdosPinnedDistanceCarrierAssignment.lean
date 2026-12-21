@@ -32,7 +32,7 @@ private theorem exists_frame_of_pair {p q : Plane} (hne : p≠q) :
   rw [← zero,← step]
   exact ⟨D,(D.pair_line hn.ne).symm⟩
 
-private def trivialFrame : CarrierFrame := ⟨0,WithLp.toLp 2 ![1,0],by norm_num⟩
+def trivialFrame : CarrierFrame := ⟨0,WithLp.toLp 2 ![1,0],by norm_num⟩
 
 def chart (l : AffineSubspace ℝ Plane) : CarrierFrame :=
   if h : ∃ D : CarrierFrame, D.line=l then Classical.choose h else trivialFrame

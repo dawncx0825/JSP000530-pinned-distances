@@ -19,7 +19,7 @@ open scoped Topology NNReal ENNReal BoundedContinuousFunction
 noncomputable section
 open Classical
 
-private def lowAxisWeight (P : Finset Plane) (K : ℕ) (a b : Plane) :=
+def lowAxisWeight (P : Finset Plane) (K : ℕ) (a b : Plane) :=
   if lineOccupancy P (baseAxis (a,b)) ≤ K then ∑ x ∈ P, completions P x a b else 0
 
 private theorem lowAxisWeight_le (P : Finset Plane) (K : ℕ) (a b : Plane) : lowAxisWeight P K a b ≤ K := by

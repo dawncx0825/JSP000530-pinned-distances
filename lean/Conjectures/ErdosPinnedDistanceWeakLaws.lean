@@ -14,7 +14,7 @@ open scoped ENNReal BoundedContinuousFunction
 noncomputable section
 open Classical
 
-private abbrev D := ↥(Metric.closedBall (0 : Plane) 3)
+abbrev D := ↥(Metric.closedBall (0 : Plane) 3)
 
 private theorem normalized_sum_bound {t N M S W : ℝ} (ht : 0 ≤ 1-t)
     (hN : 0 < N) (hM : 0 < M) (hW : 0 ≤ W)

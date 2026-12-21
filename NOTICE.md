@@ -1,3 +1,5 @@
+[Recorded module changes](lean/module-edits.json) list additional explicit Mathlib imports and helper definitions made public where their values or types appear in public declarations. The integrity check reverses these edits and the standard header transformation, then compares the original hashes.
+
 Original contributions in this verification edition are licensed under Apache-2.0. Third-party code and text retain the licenses and notices below. All 150 Lean dependency modules have new module, import and visibility headers.
 
 # Contributions and source record

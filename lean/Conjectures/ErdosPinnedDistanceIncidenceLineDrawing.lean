@@ -35,9 +35,9 @@ theorem coordinates_card (P : Finset E) (l : Line) :
   rw [← point_eq (mem_filter.mp hz).2,← point_eq (mem_filter.mp hw).2]
   change z 0 = w 0 at h; rw [h]
 
-private def rightOf (S : Finset ℝ) (u : ℝ) := S.filter (u < ·)
-private def eligible (S : Finset ℝ) := S.filter fun u => (rightOf S u).Nonempty
-private def successor (S : Finset ℝ) (u : ℝ) := if h : (rightOf S u).Nonempty then (rightOf S u).min' h else u
+def rightOf (S : Finset ℝ) (u : ℝ) := S.filter (u < ·)
+def eligible (S : Finset ℝ) := S.filter fun u => (rightOf S u).Nonempty
+def successor (S : Finset ℝ) (u : ℝ) := if h : (rightOf S u).Nonempty then (rightOf S u).min' h else u
 private theorem next_mem {S : Finset ℝ} {u : ℝ} (h : (rightOf S u).Nonempty) :
     successor S u ∈ S ∧ u < successor S u := by
   simpa only [successor,dite_eq_left h] using mem_filter.mp ((rightOf S u).min'_mem h)

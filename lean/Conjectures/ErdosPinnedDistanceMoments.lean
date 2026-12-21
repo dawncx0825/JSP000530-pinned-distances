@@ -13,7 +13,7 @@ open MeasureTheory Finset
 open scoped RealInnerProductSpace
 noncomputable section
 
-private theorem integrable_on_compact_range {Ω X : Type*} [MeasurableSpace Ω]
+theorem integrable_on_compact_range {Ω X : Type*} [MeasurableSpace Ω]
     [TopologicalSpace X] [MeasurableSpace X] [OpensMeasurableSpace X]
     {μ : Measure Ω} [IsFiniteMeasure μ] {Y : Ω → X} (hY : Measurable Y)
     {K : Set X} (hK : IsCompact K) (hk : ∀ᵐ ω ∂μ, Y ω ∈ K) (f : C(X,ℝ)) :
@@ -22,7 +22,7 @@ private theorem integrable_on_compact_range {Ω X : Type*} [MeasurableSpace Ω]
   apply Integrable.of_bound ((f.continuous.measurable.comp hY).aestronglyMeasurable) M
   exact hk.mono fun ω hω => hM ⟨_,hω,rfl⟩
 
-private def expectation {Ω X : Type*} [MeasurableSpace Ω]
+def expectation {Ω X : Type*} [MeasurableSpace Ω]
     [TopologicalSpace X] [MeasurableSpace X] [OpensMeasurableSpace X]
     (μ : Measure Ω) [IsFiniteMeasure μ] (Y : Ω → X) (hY : Measurable Y)
     {K : Set X} (hK : IsCompact K) (hk : ∀ᵐ ω ∂μ, Y ω ∈ K) : C(X,ℝ) →ₗ[ℝ] ℝ where

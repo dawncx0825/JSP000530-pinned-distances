@@ -14,7 +14,7 @@ open MeasureTheory Filter Set
 noncomputable section
 open Classical
 
-private def centerSlope : Fin 8 → ℝ := ![-2,-1/2,1/2,2,-2,-1/2,1/2,2]
+def centerSlope : Fin 8 → ℝ := ![-2,-1/2,1/2,2,-2,-1/2,1/2,2]
 
 private theorem absBound {x y : ℝ} (h : (-y ≤ x ∧ x ≤ y) ∨ (y ≤ x ∧ x ≤ -y)) : |x| ≤ |y| := by
   rcases h with H | H

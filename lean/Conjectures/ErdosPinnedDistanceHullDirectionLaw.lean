@@ -1,4 +1,5 @@
 module
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 public import Conjectures.ErdosPinnedDistanceHullDomination
 public import Conjectures.ErdosPinnedDistanceHullFiber
 

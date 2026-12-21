@@ -13,14 +13,14 @@ open scoped Topology
 noncomputable section
 open Classical
 
-private def imageEquiv {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ P.image V :=
+def imageEquiv {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ P.image V :=
   Equiv.ofBijective (fun x : P => (⟨V x,mem_image_of_mem V x.2⟩ : P.image V))
     ⟨fun x y h => Subtype.ext (hV x.2 y.2 (congrArg Subtype.val h)),by
       rintro ⟨y,hy⟩
       obtain ⟨x,hx,rfl⟩ := mem_image.mp hy
       exact ⟨⟨x,hx⟩,rfl⟩⟩
 
-private def orderLabel {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ Fin P.card :=
+def orderLabel {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ Fin P.card :=
   (imageEquiv P V hV).trans ((P.image V).orderIsoOfFin (Finset.card_image_of_injOn hV)).symm.toEquiv
 
 def siteRank {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) (x : A) : ℝ :=

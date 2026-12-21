@@ -1,4 +1,5 @@
 module
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
 public import Mathlib.Combinatorics.Additive.PluenneckeRuzsa
 public import Mathlib.Tactic
 

@@ -1,6 +1,7 @@
 """Verify the complete, bundled Solved Conjectures dependency without networking."""
 from pathlib import Path
-import hashlib
+import hashlib, json
+edits = json.loads((Path(__file__).parent/"module-edits.json").read_text())
 
 COMMIT = '3456562bf6997ea7fb9ecf439e1670c872ece665'
 HERE = Path(__file__).resolve().parent
@@ -14,6 +15,17 @@ if len(paths) != 150 or len(lines) != 152 or set(listed) != paths | {
 for name, digest in listed.items():
     data = (root/name).read_bytes()
     if name.endswith('.lean'):
+        lines = data.decode().splitlines(True)
+        for start, new, old in reversed(edits.get(Path(name).name, [])):
+            if lines[start:start+len(new)] != new:
+                raise RuntimeError('Module edit mismatch: ' + name)
+            if old:
+                if [s.removeprefix('private ') for s in old] != new:
+                    raise RuntimeError('Unexpected visibility edit')
+            elif not all(s.startswith('public import Mathlib.') for s in new):
+                raise RuntimeError('Unexpected import')
+            lines[start:start+len(new)] = old
+        data = ''.join(lines).encode()
         if not data.startswith(b'module\n') or data.count(b'\n\n@[expose] public section\n') != 1:
             raise RuntimeError('Unexpected module port: ' + name)
         imports, body = data[7:].split(b'\n\n@[expose] public section\n', 1)

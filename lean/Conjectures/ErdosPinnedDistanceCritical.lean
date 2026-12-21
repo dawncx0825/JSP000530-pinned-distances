@@ -18,7 +18,7 @@ def radiusSq (p : ℝ × ℝ) : ℝ := p.1^2 + p.2^2
 def criticalSet (b c u v : ℝ) : Set (ℝ × ℝ) :=
   {p | (radiusSq p - b) * p.1 = u ∧ (radiusSq p - c) * p.2 = v}
 
-private noncomputable def radialPolynomial (b c u v : ℝ) : ℝ[X] :=
+noncomputable def radialPolynomial (b c u v : ℝ) : ℝ[X] :=
   X * (X - C b)^2 * (X - C c)^2 - C (u^2) * (X - C c)^2 - C (v^2) * (X - C b)^2
 
 private theorem radialPolynomial_ne_zero (b c u v : ℝ) : radialPolynomial b c u v ≠ 0 := by

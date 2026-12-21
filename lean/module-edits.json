@@ -1,0 +1,152 @@
+{
+  "ErdosPinnedDistanceCarrierAssignment.lean": [
+    [
+      34,
+      [
+        "def trivialFrame : CarrierFrame := ⟨0,WithLp.toLp 2 ![1,0],by norm_num⟩\n"
+      ],
+      [
+        "private def trivialFrame : CarrierFrame := ⟨0,WithLp.toLp 2 ![1,0],by norm_num⟩\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceHullSpatialGraph.lean": [
+    [
+      16,
+      [
+        "def centerSlope : Fin 8 → ℝ := ![-2,-1/2,1/2,2,-2,-1/2,1/2,2]\n"
+      ],
+      [
+        "private def centerSlope : Fin 8 → ℝ := ![-2,-1/2,1/2,2,-2,-1/2,1/2,2]\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceMoments.lean": [
+    [
+      15,
+      [
+        "theorem integrable_on_compact_range {Ω X : Type*} [MeasurableSpace Ω]\n"
+      ],
+      [
+        "private theorem integrable_on_compact_range {Ω X : Type*} [MeasurableSpace Ω]\n"
+      ]
+    ],
+    [
+      24,
+      [
+        "def expectation {Ω X : Type*} [MeasurableSpace Ω]\n"
+      ],
+      [
+        "private def expectation {Ω X : Type*} [MeasurableSpace Ω]\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceCritical.lean": [
+    [
+      20,
+      [
+        "noncomputable def radialPolynomial (b c u v : ℝ) : ℝ[X] :=\n"
+      ],
+      [
+        "private noncomputable def radialPolynomial (b c u v : ℝ) : ℝ[X] :=\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceIncidenceLowLimit.lean": [
+    [
+      21,
+      [
+        "def lowAxisWeight (P : Finset Plane) (K : ℕ) (a b : Plane) :=\n"
+      ],
+      [
+        "private def lowAxisWeight (P : Finset Plane) (K : ℕ) (a b : Plane) :=\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceWeakLaws.lean": [
+    [
+      16,
+      [
+        "abbrev D := ↥(Metric.closedBall (0 : Plane) 3)\n"
+      ],
+      [
+        "private abbrev D := ↥(Metric.closedBall (0 : Plane) 3)\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceIncidenceLineDrawing.lean": [
+    [
+      37,
+      [
+        "def rightOf (S : Finset ℝ) (u : ℝ) := S.filter (u < ·)\n",
+        "def eligible (S : Finset ℝ) := S.filter fun u => (rightOf S u).Nonempty\n",
+        "def successor (S : Finset ℝ) (u : ℝ) := if h : (rightOf S u).Nonempty then (rightOf S u).min' h else u\n"
+      ],
+      [
+        "private def rightOf (S : Finset ℝ) (u : ℝ) := S.filter (u < ·)\n",
+        "private def eligible (S : Finset ℝ) := S.filter fun u => (rightOf S u).Nonempty\n",
+        "private def successor (S : Finset ℝ) (u : ℝ) := if h : (rightOf S u).Nonempty then (rightOf S u).min' h else u\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceHullUniform.lean": [
+    [
+      18,
+      [
+        "def triangleConstant : ℝ := 1000000000000000\n"
+      ],
+      [
+        "private def triangleConstant : ℝ := 1000000000000000\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceHullSectors.lean": [
+    [
+      16,
+      [
+        "abbrev Vec := ℝ × ℝ\n"
+      ],
+      [
+        "private abbrev Vec := ℝ × ℝ\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceHullSiteRank.lean": [
+    [
+      15,
+      [
+        "def imageEquiv {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ P.image V :=\n"
+      ],
+      [
+        "private def imageEquiv {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ P.image V :=\n"
+      ]
+    ],
+    [
+      22,
+      [
+        "def orderLabel {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ Fin P.card :=\n"
+      ],
+      [
+        "private def orderLabel {A : Type*} (P : Finset A) (V : A → ℝ) (hV : Set.InjOn V P) : P ≃ Fin P.card :=\n"
+      ]
+    ]
+  ],
+  "ErdosPinnedDistanceHullDirectionLaw.lean": [
+    [
+      1,
+      [
+        "public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric\n"
+      ],
+      []
+    ]
+  ],
+  "ErdosPinnedDistanceCarrierDoubling.lean": [
+    [
+      1,
+      [
+        "public import Mathlib.Combinatorics.Enumerative.DoubleCounting\n"
+      ],
+      []
+    ]
+  ]
+}

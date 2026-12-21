@@ -16,7 +16,7 @@ open scoped Topology
 noncomputable section
 open Classical
 
-private def triangleConstant : ℝ := 1000000000000000
+def triangleConstant : ℝ := 1000000000000000
 
 theorem irregular_fraction_simple (P : Finset Plane) (s k : ℕ) (hk : 3 ≤ k) (hn : k ≤ P.card)
     (hsize : 4 ≤ P.card) (hs : ∀ a ∈ P, ∀ b ∈ P, a ≠ b →

@@ -14,7 +14,7 @@ open Finset Set
 noncomputable section
 open Classical
 
-private abbrev Vec := ℝ × ℝ
+abbrev Vec := ℝ × ℝ
 
 /-- Successive adjacent pairs of normals in an octagonal fan. -/
 def sectorNormals : Fin 8 → Vec × Vec :=
